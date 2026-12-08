@@ -1,0 +1,33 @@
+{
+  "id": "./index.html",
+  "name": "Dead Reckoning: 100-Day Survival Simulator",
+  "short_name": "Dead Reckoning",
+  "description": "16-bit tactical zombie apocalypse survival simulator. Outlast 100 days in Sector 9.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#2b3036",
+  "theme_color": "#2b3036",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "https://deadreckoning100.gamer.gd/images/icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://deadreckoning100.gamer.gd/images/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' fill='%232b3036'/%3E%3Ccircle cx='256' cy='256' r='96' fill='none' stroke='%239eb384' stroke-width='22'/%3E%3Ccircle cx='256' cy='256' r='28' fill='%23dc2626'/%3E%3Cpath d='M256 112v48M256 352v48M112 256h48M352 256h48' stroke='%239eb384' stroke-width='22' stroke-linecap='square'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

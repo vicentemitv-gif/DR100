@@ -1,0 +1,424 @@
+/**
+ * ============================================================================
+ * DEAD RECKONING: 100-DAY SURVIVAL SIMULATOR — TACTICAL HUD STYLESHEET (v4.5.0)
+ *   - Rarity Tier Borders, Badges & Text Colors (Common -> Mythic)
+ *   - Hostile Faction & Apex Boss Combat Card Styling
+ *   - Combat Impact Shake, Critical Hit Portrait Flash & Damage Vignette Pulse
+ *   - Tactical Combat Stance Highlight & Telegraph Counter Prompts
+ *   - Animated Upgrade, Consumable, Reload & Footsteps Transit Tracks
+ *   - Comic-Book Speech Bubbles (Survivor Roster & Radio Distress)
+ *   - Zero-Scroll Mobile Combat HUD Lock & Bottom Combat Action Dock
+ * ============================================================================
+ */
+
+/* ==================== GEAR RARITY TIER STYLING ==================== */
+.rarity-common {
+  color: #cbd2d9;
+}
+
+.rarity-uncommon {
+  color: #4ade80;
+}
+
+.rarity-rare {
+  color: #38bdf8;
+}
+
+.rarity-legendary {
+  color: #fbbf24;
+}
+
+.rarity-mythic {
+  color: #f472b6;
+}
+
+.rarity-badge-common {
+  background-color: #181a1f;
+  border: 1px solid #4b5563;
+  color: #cbd2d9;
+}
+
+.rarity-badge-uncommon {
+  background-color: #13261b;
+  border: 1px solid #22c55e;
+  color: #4ade80;
+}
+
+.rarity-badge-rare {
+  background-color: #112233;
+  border: 1px solid #0ea5e9;
+  color: #7dd3fc;
+}
+
+.rarity-badge-legendary {
+  background-color: #2b210e;
+  border: 1px solid #f59e0b;
+  color: #fde047;
+}
+
+.rarity-badge-mythic {
+  background-color: #2c1426;
+  border: 1px solid #ec4899;
+  color: #f9a8d4;
+}
+
+.rarity-card-common {
+  border: 1px solid #2e323b;
+}
+
+.rarity-card-uncommon {
+  border: 1px solid #15803d;
+}
+
+.rarity-card-rare {
+  border: 1px solid #0369a1;
+}
+
+.rarity-card-legendary {
+  border: 1px solid #b45309;
+}
+
+.rarity-card-mythic {
+  border: 1px solid #be185d;
+}
+
+/* ==================== VITAL METER COLORS ==================== */
+.vital-health-text { color: #4ade80; }
+.vital-health-bar { background-color: #22c55e; }
+
+.vital-stamina-text { color: #7dd3fc; }
+.vital-stamina-bar { background-color: #0ea5e9; }
+
+.vital-hunger-text { color: #fdba74; }
+.vital-hunger-bar { background-color: #f97316; }
+
+.vital-hydration-text { color: #67e8f9; }
+.vital-hydration-bar { background-color: #06b6d4; }
+
+.vital-morale-text { color: #fde047; }
+.vital-morale-bar { background-color: #eab308; }
+
+.vital-infection-text { color: #fca5a5; }
+.vital-infection-bar { background-color: #ef4444; }
+
+.vital-morality-text { color: #c4b5fd; }
+.vital-morality-bar { background-color: #8b5cf6; }
+
+.vital-trauma-text { color: #f9a8d4; }
+.vital-trauma-bar { background-color: #ec4899; }
+
+.vital-pressure-text { color: #facc15; }
+.vital-pressure-bar { background-color: #eab308; }
+
+.vital-fatigue-text { color: #cbd5e1; }
+.vital-fatigue-bar { background-color: #64748b; }
+
+/* ==================== TEMPERATURE BADGES ==================== */
+.temp-temperate {
+  background-color: #16241b;
+  border-color: #22c55e;
+  color: #86efac;
+}
+
+.temp-hot,
+.temp-heatwave {
+  background-color: #2c1714;
+  border-color: #ef4444;
+  color: #fca5a5;
+}
+
+.temp-chilly,
+.temp-freezing {
+  background-color: #122230;
+  border-color: #38bdf8;
+  color: #bae6fd;
+}
+
+/* ==================== HOSTILE FACTION & BOSS CARDS ==================== */
+.enemy-card-infected {
+  border: 1px solid #84cc16;
+  background-color: #1b2016;
+}
+
+.enemy-text-infected {
+  color: #bef264;
+}
+
+.enemy-hp-infected {
+  background-color: #84cc16;
+}
+
+.enemy-card-special {
+  border: 1px solid #f97316;
+  background-color: #241913;
+}
+
+.enemy-text-special {
+  color: #fdba74;
+}
+
+.enemy-hp-special {
+  background-color: #f97316;
+}
+
+.enemy-card-raider {
+  border: 1px solid #eab308;
+  background-color: #242012;
+}
+
+.enemy-text-raider {
+  color: #fde047;
+}
+
+.enemy-hp-raider {
+  background-color: #eab308;
+}
+
+.enemy-card-boss {
+  border: 1px solid #ef4444;
+  background-color: #281418;
+}
+
+.enemy-text-boss {
+  color: #fca5a5;
+}
+
+.enemy-hp-boss {
+  background-color: #ef4444;
+}
+
+/* ==================== COMBAT STANCE, COUNTER & FEEDBACK ANIMATIONS ==================== */
+.combat-stance-active {
+  background-color: #293327 !important;
+  border-color: #4ade80 !important;
+  color: #ffffff !important;
+  font-weight: 700;
+}
+
+@keyframes counterPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.45);
+    border-color: #fbbf24;
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(251, 191, 36, 0);
+    border-color: #fef08a;
+  }
+}
+
+.combat-counter-highlight {
+  animation: counterPulse 1.1s ease-in-out infinite;
+  border-color: #fbbf24 !important;
+}
+
+@keyframes combatShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+.combat-shake {
+  animation: combatShake 0.28s ease-in-out;
+}
+
+@keyframes enemyCritFlash {
+  0% { filter: brightness(2.4) saturate(0.4); transform: scale(1.05); }
+  100% { filter: brightness(1) saturate(1); transform: scale(1); }
+}
+
+.combat-crit-flash {
+  animation: enemyCritFlash 0.34s ease-out;
+}
+
+@keyframes screenDamagePulse {
+  0% { box-shadow: inset 0 0 0 0 rgba(239, 68, 68, 0); }
+  25% { box-shadow: inset 0 0 54px rgba(239, 68, 68, 0.55); }
+  100% { box-shadow: inset 0 0 0 0 rgba(239, 68, 68, 0); }
+}
+
+.screen-damage-pulse {
+  animation: screenDamagePulse 0.48s ease-out;
+}
+
+/* ==================== BRASS AMMO PIPS ==================== */
+.ammo-pip-filled {
+  display: inline-block;
+  width: 6px;
+  height: 12px;
+  background-color: #f59e0b;
+  border: 1px solid #fef08a;
+  border-radius: 1px;
+}
+
+.ammo-pip-empty {
+  display: inline-block;
+  width: 6px;
+  height: 12px;
+  background-color: #181a1f;
+  border: 1px solid #383d47;
+  border-radius: 1px;
+}
+
+/* ==================== ANIMATED UPGRADE, CONSUMABLE & RELOAD PROGRESS ==================== */
+.upgrade-progress-track {
+  position: relative;
+  width: 100%;
+  height: 28px;
+  background-color: #121316;
+  border: 1px solid #828f78;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upgrade-progress-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(74, 222, 128, 0.42),
+    rgba(74, 222, 128, 0.42) 8px,
+    rgba(34, 197, 94, 0.25) 8px,
+    rgba(34, 197, 94, 0.25) 16px
+  );
+  transition: width 0.06s linear;
+  pointer-events: none;
+}
+
+.upgrade-progress-label {
+  position: relative;
+  z-index: 2;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 10px;
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
+}
+
+@keyframes upgradeBuildGlow {
+  0%, 100% { border-color: #828f78; }
+  50% { border-color: #4ade80; }
+}
+
+.upgrade-card-building {
+  animation: upgradeBuildGlow 0.9s ease-in-out infinite;
+}
+
+@keyframes upgradeCompleteFlash {
+  0% { background-color: rgba(74, 222, 128, 0.28); border-color: #4ade80; }
+  100% { background-color: transparent; }
+}
+
+.upgrade-complete-flash {
+  animation: upgradeCompleteFlash 0.85s ease-out;
+}
+
+/* ==================== FOOTSTEPS TRANSIT INDICATOR ==================== */
+.footstep-pip {
+  font-size: 13px;
+  line-height: 1;
+  opacity: 0.22;
+  filter: grayscale(1);
+  transition: transform 0.14s ease, opacity 0.14s ease, filter 0.14s ease;
+  user-select: none;
+}
+
+.footstep-pip.footstep-left {
+  transform: rotate(-14deg);
+}
+
+.footstep-pip.footstep-right {
+  transform: rotate(14deg) translateY(2px);
+}
+
+.footstep-pip.is-stepped {
+  opacity: 0.88;
+  filter: grayscale(0);
+}
+
+.footstep-pip.is-current-step {
+  opacity: 1;
+  filter: grayscale(0) drop-shadow(0 0 4px rgba(74, 222, 128, 0.75));
+  transform: scale(1.25);
+}
+
+/* ==================== COMIC-BOOK SPEECH BUBBLES ==================== */
+.comic-speech-bubble {
+  background-color: #1f2229;
+  border: 1.5px solid #828f78;
+  border-radius: 6px;
+}
+
+.radio-speech-bubble {
+  border-radius: 6px;
+}
+
+.radio-tab-speech-bubble {
+  border-radius: 6px;
+}
+
+/* ==================== ZERO-SCROLL MOBILE COMBAT HUD LOCK (< 1024PX) ==================== */
+@media (max-width: 1023px) {
+  button,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+
+  #screen-game.is-combat-locked #sticky-telemetry-bar {
+    display: none !important;
+  }
+
+  #screen-game.is-combat-locked #scene-column {
+    position: fixed;
+    inset: calc(46px + env(safe-area-inset-top)) 0 calc(174px + env(safe-area-inset-bottom)) 0;
+    z-index: 35;
+    display: flex;
+    flex-direction: column;
+    border-left: 0;
+    border-right: 0;
+    border-bottom: 0;
+    background-color: #121316;
+  }
+
+  #screen-game.is-combat-locked #scene-scroll-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem;
+    padding-bottom: calc(0.5rem + env(safe-area-inset-bottom));
+    overflow-y: auto;
+  }
+
+  #screen-game.is-combat-locked #center-view-ops,
+  #screen-game.is-combat-locked #combat-panel,
+  #screen-game.is-combat-locked #drop-defense-panel,
+  #screen-game.is-combat-locked #invasion-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  #screen-game.is-combat-locked #center-view-ops.hidden,
+  #screen-game.is-combat-locked #combat-panel.hidden,
+  #screen-game.is-combat-locked #drop-defense-panel.hidden,
+  #screen-game.is-combat-locked #invasion-panel.hidden {
+    display: none !important;
+  }
+
+  #screen-game.is-combat-locked #combat-enemy-card {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+  }
+
+  #screen-game.is-combat-locked #combat-panel button {
+    transition: transform 0.06s ease, background-color 0.1s ease, border-color 0.1s ease;
+  }
+}

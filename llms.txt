@@ -1,0 +1,19 @@
+# Dead Reckoning: 100-Day Survival Simulator
+
+> A free-to-play, browser-based post-apocalyptic survival RPG set inside quarantined Sector 9. Survive 100 days across 4 distinct survivor archetypes, manage tactical ammunition carriers, fortify your Basecamp HQ, explore residential homes room-by-room, and extract on Day 100.
+
+## Canonical URL & Access
+- **Play Free Online:** https://deadreckoning100.gamer.gd/
+- **Platform:** Desktop & Mobile Web Browser (HTML5 / JavaScript, no download or account required)
+- **Genre:** Post-Apocalyptic Survival RPG, Turn-Based Tactical Strategy, Resource Management, Roguelike
+
+## Core Gameplay Mechanics
+- **100-Day Campaign & 5-AP Day/Night Cycle:** Each day provides 5 Action Points (AP) advancing time from Dawn through Morning, Afternoon, Dusk, Night, and Midnight, dynamically shifting temperature, ambush risk, and weapon ballistics.
+- **4 Survivor Archetypes:**
+  1. **Field Medic:** Trauma specialist (+15 Medkit Heal, +10% Infection Cure, 5 Medkit capacity).
+  2. **Urban Scavenger:** Agile looter (+4 Stealth/Evade D20, +1 bonus Food/Scrap on loot runs, starts with Archery Quiver).
+  3. **Veteran Marksman:** Sharpshooter (+8 Ranged DMG, +3 Critical Headshot D20, carries 2 Rifle Magazines).
+  4. **Combat Engineer:** Fortification builder (+10 Fortify Defense, +15% Gear Repair, +5 Melee DMG, starts with 6 Scrap).
+- **Tactical Turn-Based Combat:** Features enemy intent telegraphs (*Lunge & Bite*, *Laser-Sighted Aim*, *Riot Brace*, *Frenzied Swarm*), 3-way combat stances (*Snap*, *Steady Aim*, *Guard & Riposte*), weapon-class ammunition pouches (Rifle Magazines, Pistol Clips, Shotgun Shells, Gauss Railgun Cells, Archery Quiver), and multi-wave horde encounters.
+- **Living Sector 9 Map & Fog-of-War Exploration:** 7 interconnected districts with 3-tier recon fog-of-war, residential home interiors with moral dilemmas and delayed world consequences, location-locked Sublevel Dungeons, and Basecamp HQ upgrades (Levels 1–10).
+- **Zero-Database Vanguard Ladder:** Client-side competitive ranking with deterministic Reckoning Rating (RR), synchronized UTC Weekly Seed Directives, and tamper-checked FNV-1a Vanguard Passport Codes (`#rival=` share links).

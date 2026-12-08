@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#121316" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="keywords" content="Dead Reckoning FAQ, 100-Day Survival Simulator help, Sector 9 PIN codes, Helipad Charlie extraction, browser survival RPG guide" />
+  <meta name="description" content="Official Tactical FAQ & Survival Field Manual for Dead Reckoning: 100-Day Survival Simulator. Learn about archetypes, unlockable Sector 9 zones, electronic access panels, basecamp upgrades, and Day 100 extraction." />
+  <title>FAQ &amp; Field Manual — Dead Reckoning: 100-Day Survival Simulator</title>
+  <link rel="canonical" href="https://deadreckoning100.gamer.gd/faq.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Dead Reckoning: 100-Day Survival Simulator" />
+  <meta property="og:title" content="FAQ & Field Manual — Dead Reckoning: 100-Day Survival Simulator" />
+  <meta property="og:description" content="Official answers for Dead Reckoning: survivor archetypes, unlockable Sector 9 districts, 4-digit access panel PIN codes, lockpicks, real-time combat, and Day 100 extraction." />
+  <meta property="og:url" content="https://deadreckoning100.gamer.gd/faq.html" />
+  <meta property="og:image" content="https://deadreckoning100.gamer.gd/images/sector_9_map.jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="FAQ & Field Manual — Dead Reckoning: 100-Day Survival Simulator" />
+  <meta name="twitter:description" content="Official tactical FAQ covering Sector 9 zones, electronic access panels, basecamp HQ upgrades, and Day 100 ally extraction." />
+  <meta name="twitter:image" content="https://deadreckoning100.gamer.gd/images/sector_9_map.jpeg" />
+  <link rel="icon" type="image/png" href="https://deadreckoning100.gamer.gd/images/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Play:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Schema.org FAQPage Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I survive all 100 days in Dead Reckoning?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Manage your 5 daily Action Points (AP), maintain Satiety, Hydration, Health, and Infection below critical thresholds, fortify your Basecamp HQ, and reach Extraction Helipad Charlie on Day 100."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I unlock the hidden Sector 9 zones and Extraction Helipad Charlie?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vanguard Bio-Research Lab unlocks at Day 20+ with 55% Sector Recon (4+ sectors) or 1+ Apex Boss slain. Black-Site Command Bunker unlocks at Day 45+ with Basecamp HQ Lv.4+ and a 75% campaign progress rate. Extraction Helipad Charlie remains classified until Day 90, when it decrypts with a live countdown timer to Day 100."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do Zone Electronic Access Panels and 4-digit PIN codes work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Each Sector 9 district has a security access panel in its high-security landmark and Sublevel Dungeon. Defeat hostiles in that zone (45% drop chance, 100% on Bosses) or search residential homes (60% chance) to recover the 4-digit PIN code, or attempt a diagnostic jumper splice using 2 Scrap."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does my choice at Day 100 Extraction affect the ending?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. At dawn on Day 100 at Helipad Charlie, if you have active Allied survivors, you can choose to bring them aboard Chopper Charlie (+25 Morality, +600 Vanguard RR bonus, and the Unit Extracted epilogue) or leave them behind (-35 Morality, +30% Trauma, -450 RR penalty, and the Solo Betrayal epilogue)."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    body {
+      background-color: #121316;
+      color: #e4e7ec;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    .font-pixel {
+      font-family: 'Play', 'Inter', sans-serif;
+      letter-spacing: 0.03em;
+    }
+    .tactical-panel {
+      background-color: #181a1f;
+      border: 1px solid #2e323b;
+      border-radius: 6px;
+    }
+    .tactical-card {
+      background-color: #1f2229;
+      border: 1px solid #2e323b;
+      border-radius: 6px;
+      transition: border-color 0.16s ease, background-color 0.16s ease;
+    }
+    .tactical-card:hover {
+      border-color: #4b5563;
+    }
+    .tactical-card.is-open {
+      border-color: #828f78;
+      background-color: #22262e;
+    }
+    .filter-pill {
+      background-color: #181a1f;
+      border: 1px solid #383d47;
+      color: #cbd2d9;
+      border-radius: 6px;
+      transition: all 0.15s ease;
+      cursor: pointer;
+    }
+    .filter-pill:hover {
+      background-color: #262a33;
+      color: #ffffff;
+    }
+    .filter-pill.is-active {
+      background-color: #293327;
+      border-color: #828f78;
+      color: #ffffff;
+      font-weight: 700;
+    }
+    .chevron-icon {
+      transition: transform 0.2s ease;
+    }
+    .tactical-card.is-open .chevron-icon {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-[#828f78] selection:text-white">
+
+  <!-- TOP NAVIGATION BAR -->
+  <header class="sticky top-0 z-30 bg-[#181a1f]/95 backdrop-blur-sm border-b border-[#2e323b]">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+      <a href="index.html" class="flex items-center gap-2.5 min-w-0 group">
+        <div class="w-8 h-8 rounded bg-[#121316] border border-[#383d47] p-0.5 flex items-center justify-center shrink-0 overflow-hidden">
+          <img
+            src="https://deadreckoning100.gamer.gd/images/icon.png"
+            onerror="this.onerror=null;this.src='https://placehold.co/64x64/121316/4ade80?text=S9';"
+            alt="Dead Reckoning Emblem"
+            class="w-full h-full object-contain"
+          />
+        </div>
+        <div class="min-w-0">
+          <div class="font-pixel text-xs sm:text-sm font-bold text-white uppercase tracking-wider truncate group-hover:text-[#4ade80] transition">
+            DEAD RECKONING <span class="text-[#9ca3af]">// FIELD FAQ</span>
+          </div>
+          <div class="font-mono text-[10px] text-[#9ca3af] hidden sm:block">SECTOR 9 SURVIVAL DATABASE &amp; TACTICAL MANUAL</div>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="guide.html" class="px-3 py-2 min-w-[44px] min-h-[44px] rounded bg-[#121316] hover:bg-[#262a33] border border-[#383d47] font-pixel text-xs text-[#cbd2d9] hover:text-white uppercase inline-flex items-center justify-center gap-1.5 transition">
+          <span>📖</span>
+          <span class="hidden sm:inline">FIELD GUIDE</span>
+        </a>
+        <a href="index.html" class="px-3 py-2 min-h-[44px] rounded bg-[#293327] hover:bg-[#344231] border border-[#828f78] font-pixel text-xs font-bold text-white uppercase inline-flex items-center justify-center gap-1.5 transition">
+          <span>◀</span>
+          <span>LAUNCH SIMULATOR</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+
+    <!-- HERO BRIEFING BANNER -->
+    <section class="tactical-panel p-5 sm:p-6 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="px-2.5 py-1 rounded bg-[#121316] border border-[#828f78] font-mono text-[11px] font-bold text-[#4ade80]">
+          ● QUARANTINE BRIEFING // v4.5.0
+        </span>
+        <span id="faq-match-counter" class="font-mono text-xs text-[#9ca3af]">
+          SHOWING ALL FIELD ENTRIES
+        </span>
+      </div>
+
+      <div class="space-y-1.5">
+        <h1 class="font-pixel text-xl sm:text-2xl font-bold text-white uppercase tracking-wide">
+          Sector 9 Frequently Asked Questions
+        </h1>
+        <p class="text-sm text-[#cbd2d9] leading-relaxed max-w-3xl">
+          Everything you need to survive 100 days inside quarantined Sector 9—covering survivor classes, Basecamp HQ expansions, electronic access panel PIN codes, real-time combat stances, and Day 100 extraction decisions.
+        </p>
+      </div>
+
+      <!-- INSTANT KEYWORD SEARCH INPUT -->
+      <div class="relative">
+        <label for="faq-search-input" class="sr-only">Search Sector 9 FAQ</label>
+        <div class="flex items-center bg-[#121316] border border-[#383d47] focus-within:border-[#828f78] rounded-md px-3">
+          <span class="text-[#9ca3af] text-sm mr-2.5" aria-hidden="true">🔍</span>
+          <input
+            id="faq-search-input"
+            type="search"
+            placeholder="Search topics (e.g. PIN code, Helipad Charlie, lockpicks, bite wound, Save Slot 1, allies)..."
+            class="w-full min-h-[46px] bg-transparent text-sm text-white placeholder-[#6b7280] focus:outline-none"
+          />
+          <button
+            id="btn-clear-search"
+            type="button"
+            class="hidden ml-2 px-2 py-1 rounded bg-[#1f2229] border border-[#383d47] font-mono text-[10px] text-[#cbd2d9] hover:text-white"
+          >
+            CLEAR
+          </button>
+        </div>
+      </div>
+
+      <!-- CATEGORY FILTER TABS -->
+      <div id="faq-category-bar" role="tablist" aria-label="FAQ Categories" class="flex flex-wrap items-center gap-2 pt-1">
+        <button type="button" data-cat="ALL" class="filter-pill is-active min-h-[38px] px-3 py-1.5 font-pixel text-[11px] uppercase">
+          🌐 ALL TOPICS
+        </button>
+        <button type="button" data-cat="BASICS" class="filter-pill min-h-[38px] px-3 py-1.5 font-pixel text-[11px] uppercase">
+          🧭 BASICS &amp; CLASSES
+        </button>
+        <button type="button" data-cat="ZONES" class="filter-pill min-h-[38px] px-3 py-1.5 font-pixel text-[11px] uppercase">
+          🗺️ ZONES &amp; BASECAMP
+        </button>
+        <button type="button" data-cat="LOCKS" class="filter-pill min-h-[38px] px-3 py-1.5 font-pixel text-[11px] uppercase">
+          🔢 ACCESS PANELS &amp; LOCKS
+        </button>
+        <button type="button" data-cat="COMBAT" class="filter-pill min-h-[38px] px-3 py-1.5 font-pixel text-[11px] uppercase">
+          ⚔️ COMBAT &amp; DAY 100
+        </button>
+        <button type="button" data-cat="SAVES" class="filter-pill min-h-[38px] px-3 py-1.5 font-pixel text-[11px] uppercase">
+          💾 SAVES &amp; LADDER
+        </button>
+      </div>
+    </section>
+
+    <!-- EXPAND / COLLAPSE UTILITY BAR -->
+    <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+      <span class="font-mono text-xs text-[#9ca3af]">TIP: Click any question card to expand detailed tactical intel.</span>
+      <div class="flex items-center gap-2">
+        <button id="btn-expand-all" type="button" class="filter-pill min-h-[36px] px-2.5 py-1 font-pixel text-[10px] uppercase">
+          + EXPAND ALL
+        </button>
+        <button id="btn-collapse-all" type="button" class="filter-pill min-h-[36px] px-2.5 py-1 font-pixel text-[10px] uppercase">
+          − COLLAPSE ALL
+        </button>
+      </div>
+    </div>
+
+    <!-- ACCORDION FAQ LIST -->
+    <section id="faq-accordion-list" aria-label="Frequently Asked Questions" class="space-y-3"></section>
+
+    <!-- EMPTY SEARCH FALLBACK -->
+    <div id="faq-empty-state" class="hidden tactical-panel p-8 text-center space-y-3">
+      <div class="font-pixel text-sm font-bold text-[#fbbf24] uppercase">NO MATCHING INTEL FOUND</div>
+      <p class="text-sm text-[#9ca3af] max-w-md mx-auto">
+        No field manual entries matched your search query. Try searching for broader terms like <strong class="text-white">PIN</strong>, <strong class="text-white">Basecamp</strong>, <strong class="text-white">Vaccine</strong>, or <strong class="text-white">Extraction</strong>.
+      </p>
+      <button id="btn-reset-filters" type="button" class="px-4 py-2 min-h-[42px] rounded bg-[#293327] border border-[#828f78] font-pixel text-xs font-bold text-white uppercase">
+        RESET FILTERS
+      </button>
+    </div>
+
+    <!-- QUICK FIELD REFERENCE CARDS -->
+    <section class="tactical-panel p-5 space-y-3">
+      <div class="flex items-center justify-between gap-2 border-b border-[#2e323b] pb-2.5">
+        <h2 class="font-pixel text-xs sm:text-sm font-bold text-white uppercase">⌨️ DESKTOP HOTKEYS &amp; QUICK REFERENCE</h2>
+        <span class="font-mono text-[10px] text-[#4ade80]">WORKS ON DESKTOP BROWSERS</span>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 font-mono text-xs">
+        <div class="p-2.5 rounded bg-[#121316] border border-[#2e323b]">
+          <div class="text-[#9ca3af] text-[10px]">WORKSPACE TABS</div>
+          <div class="text-white mt-1"><strong>[O]</strong> Ops • <strong>[M]</strong> Map • <strong>[G]</strong> Gear • <strong>[K]</strong> Base • <strong>[T]</strong> Radio • <strong>[A]</strong> Unit</div>
+        </div>
+        <div class="p-2.5 rounded bg-[#121316] border border-[#2e323b]">
+          <div class="text-[#9ca3af] text-[10px]">0-AP CONSUMABLES</div>
+          <div class="text-white mt-1"><strong>[F]</strong> Eat • <strong>[U]</strong> Drink • <strong>[H]</strong> Medkit • <strong>[B]</strong> Fortify • <strong>[R]</strong> Rest</div>
+        </div>
+        <div class="p-2.5 rounded bg-[#121316] border border-[#2e323b]">
+          <div class="text-[#9ca3af] text-[10px]">COMBAT &amp; STANCES</div>
+          <div class="text-white mt-1"><strong>[1–4]</strong> Actions • <strong>[Q]</strong> Cycle Stance • <strong>[Z]</strong> Combat Meds</div>
+        </div>
+        <div class="p-2.5 rounded bg-[#121316] border border-[#2e323b]">
+          <div class="text-[#9ca3af] text-[10px]">ACCESS PANEL KEYPAD</div>
+          <div class="text-white mt-1"><strong>[0–9]</strong> Digits • <strong>[Backspace]</strong> Clear • <strong>[Enter]</strong> Submit</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#181a1f] border-t border-[#2e323b] mt-8">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#9ca3af]">
+      <div class="font-pixel text-[11px] text-[#cbd2d9]">DEAD RECKONING: 100-DAY SURVIVAL SIMULATOR</div>
+      <div class="font-mono text-[11px]">100% BROWSER-BASED • ZERO DOWNLOADS • LOCAL SAVE SLOT 1</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const FAQ_ENTRIES = [
+        {
+          id: 'faq-goal',
+          category: 'BASICS',
+          categoryLabel: 'BASICS & CLASSES',
+          q: 'What is Dead Reckoning: 100-Day Survival Simulator and how do I win?',
+          a: 'Dead Reckoning is a free browser-based post-apocalyptic survival RPG set inside quarantined Sector 9. Each day grants 5 Action Points (AP) that advance time from Dawn through Midnight. To win, survive all 100 days without letting Health drop to 0% or Infection reach 100%, and reach Extraction Helipad Charlie on Day 100.'
+        },
+        {
+          id: 'faq-archetypes',
+          category: 'BASICS',
+          categoryLabel: 'BASICS & CLASSES',
+          q: 'What are the differences between the 4 Survivor Archetypes?',
+          a: '• Field Medic: Medkits heal +15 extra HP and cure +10% extra Infection; starts with 5 Medkit capacity.\n• Urban Scavenger: +4 Stealth & Evade D20 bonus, +1 bonus Food/Scrap when looting, only 15% lockpick break risk, and starts with an Archery Quiver.\n• Veteran Marksman: +8 Ranged DMG, +3 Headshot Crit D20, +6% Accuracy, and starts with 2 Rifle Magazines.\n• Combat Engineer: +10 Fortify Defense, +15% Gear Repair, +5 Melee DMG, 20% lockpick break risk, and starts with 6 Scrap.'
+        },
+        {
+          id: 'faq-vitals-bite',
+          category: 'BASICS',
+          categoryLabel: 'BASICS & CLASSES',
+          q: 'How do Bite Wounds, Bleeding, Pressure, and Fatigue work?',
+          a: '• Bleeding (BLD): Drains HP overnight and applies -10% Accuracy. Stop it with 1 Scrap (Bandage) or a Medkit.\n• Infected Bite (BITE): Doubles (2X) all incoming Infection gain! Medkits cannot remove a Bite wound—only an Antiviral Vaccine (found in Clinics, Labs, or Supply Drops) cures BITE and purges Infection to 0%.\n• Pressure & Fatigue: High combat stress and low AP build Pressure and Fatigue, reducing Ranged Accuracy and D20 checks. Eat, drink, or use Catch Breath (-1 Food) to recover.'
+        },
+        {
+          id: 'faq-unlock-zones',
+          category: 'ZONES',
+          categoryLabel: 'ZONES & BASECAMP',
+          q: 'How do I unlock the hidden Sector 9 districts and Extraction Helipad Charlie?',
+          a: 'Sector 9 features 7 starting districts plus 3 progressive zones:\n• Vanguard Bio-Research Lab (BIO-LAB): Unlocks at Day 20+ once you reach 55% Sector Recon (4+ districts scouted) OR defeat 1+ Apex Boss.\n• Black-Site Command Bunker (BLACK-SITE): Unlocks at Day 45+ with Basecamp HQ Lv.4+ and a 75% overall Campaign Progress Rate.\n• Extraction Helipad Charlie (EVAC): Completely hidden from the map until Day 90, when its coordinates decrypt and display a live Day Countdown Timer (T-Minus 10 Days) to Day 100.'
+        },
+        {
+          id: 'faq-basecamp-return',
+          category: 'ZONES',
+          categoryLabel: 'ZONES & BASECAMP',
+          q: 'What happens if I run out of AP while away from my Home Basecamp?',
+          a: 'Basecamp HQ upgrades, expansions, wall repairs, and airtight storage are only accessible when stationed in your Home Basecamp sector. If you are deployed in another district and lack the AP needed to march back, open the BASE tab (or Slot 4 in OPS) and select Pitch Field Camp (⛺) to replenish +2 AP and recover Fatigue (with a small ambush risk reduced by Allied survivors in that sector).'
+        },
+        {
+          id: 'faq-food-spoilage',
+          category: 'ZONES',
+          categoryLabel: 'ZONES & BASECAMP',
+          q: 'Why does carried Food spoil overnight, and how do I prevent it?',
+          a: 'Unstored rations carried in your field pack risk spoiling overnight—especially during Hot or Heatwave weather—and carrying excess food increases transit ambush scent. Stash surplus rations in your Basecamp Supply Storage Cache (BASE tab), which is airtight and prevents spoilage. Upgrading your Reinforced Storage Locker also protects stored supplies from Raiders and Hordes.'
+        },
+        {
+          id: 'faq-access-panels',
+          category: 'LOCKS',
+          categoryLabel: 'ACCESS PANELS & LOCKS',
+          q: 'Where do I find 4-digit PIN codes for Electronic Access Panels?',
+          a: 'Each Sector 9 district features a high-security Electronic Access Panel in its main landmark and as a keypad override on locked Sublevel Dungeon wings. You can recover that district’s 4-digit PIN code by defeating hostile patrols/bosses in that zone (45% drop rate, 100% on Bosses) or by cautiously searching local residential homes (60% chance). Once found, the keypad offers a 1-tap Auto-Fill PIN button.'
+        },
+        {
+          id: 'faq-lockpicks-vaults',
+          category: 'LOCKS',
+          categoryLabel: 'ACCESS PANELS & LOCKS',
+          q: 'How do Disposable Lockpicks and Rotary Combination Vaults work?',
+          a: '• Pin-Tumbler Locks: Lift each pin to the shear line and press SET PIN. Wrong heights risk snapping a Disposable Lockpick (15% break chance for Scavengers, 20% for Engineers, 55% standard). You can file +2 Lockpicks from 1 Scrap anytime.\n• Rotary Vault Dials: Drag the knurled 00–39 dial circularly (or use step buttons) to feel heavy tumbler clicks within ±2 ticks, or spend 3 Stamina to search nearby drawers for combination clues. Forcing locks/vaults open without tools is instant, but creates loud noise and risks physical bleeding injuries.'
+        },
+        {
+          id: 'faq-combat-atb',
+          category: 'COMBAT',
+          categoryLabel: 'COMBAT & DAY 100',
+          q: 'How do Real-Time Combat timers, Telegraphs, and Stances work?',
+          a: 'During Tactical Combat, Basecamp Invasions, and Supply Drop Defense, enemies charge attacks on a real-time strike bar while your Action Readiness cools down between moves. Watch the Enemy Telegraph banner:\n• Lunge & Bite Wind-Up: Counter with Guard/Riposte stance or a Scrap Shrapnel Decoy stun.\n• Laser-Sighted Aim: Suppress with Ranged Fire or Guard.\n• Riot Brace & Cover: Break their guard with Close-Quarters Melee.'
+        },
+        {
+          id: 'faq-day100-allies',
+          category: 'COMBAT',
+          categoryLabel: 'COMBAT & DAY 100',
+          q: 'How does the Day 100 Extraction Ally Choice affect the ending?',
+          a: 'When Day 100 concludes, you deploy to Extraction Helipad Charlie as Extraction Chopper Charlie lands under fire. If you have active Allied survivors in your unit, you must decide:\n• Bring Allies Aboard Chopper Charlie: Evacuates your entire unit, awards +25 Morality, sets Morale to 100, adds +600 Vanguard RR bonus, and unlocks the Vanguard Unit Extracted epilogue.\n• Board Alone & Leave Allies Behind: Inflicts -35 Morality, +30% Trauma, -450 Vanguard RR penalty, and triggers the Solo Betrayal epilogue.'
+        },
+        {
+          id: 'faq-saves-ladder',
+          category: 'SAVES',
+          categoryLabel: 'SAVES & LADDER',
+          q: 'How do Save Slot 1 and Vanguard Passport Codes work without an account?',
+          a: 'Dead Reckoning automatically saves your active run to browser localStorage (Save Slot 1) after every action and dawn transition, and you can also click SAVE in the top bar. When a run ends, the game generates a tamper-checked Vanguard Passport Code (using an FNV-1a cryptographic signature) and a shareable #rival= challenge link so you can compare scores on the Vanguard Ladder without creating an account.'
+        }
+      ];
+
+      let selectedCategory = 'ALL';
+      let searchQuery = '';
+      const openIds = new Set(['faq-goal', 'faq-unlock-zones', 'faq-access-panels']);
+
+      const listEl = document.getElementById('faq-accordion-list');
+      const emptyEl = document.getElementById('faq-empty-state');
+      const counterEl = document.getElementById('faq-match-counter');
+      const searchInput = document.getElementById('faq-search-input');
+      const clearBtn = document.getElementById('btn-clear-search');
+
+      function escapeHtml(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function getFilteredEntries() {
+        const q = searchQuery.trim().toLowerCase();
+        return FAQ_ENTRIES.filter((item) => {
+          const catMatch = selectedCategory === 'ALL' || item.category === selectedCategory;
+          if (!catMatch) return false;
+          if (!q) return true;
+          return (
+            item.q.toLowerCase().includes(q) ||
+            item.a.toLowerCase().includes(q) ||
+            item.categoryLabel.toLowerCase().includes(q)
+          );
+        });
+      }
+
+      function renderFaqList() {
+        const matches = getFilteredEntries();
+        if (counterEl) {
+          counterEl.textContent = `SHOWING ${matches.length} OF ${FAQ_ENTRIES.length} FIELD ENTRIES`;
+        }
+        if (clearBtn) {
+          clearBtn.classList.toggle('hidden', searchQuery.trim().length === 0);
+        }
+
+        if (matches.length === 0) {
+          listEl.innerHTML = '';
+          emptyEl.classList.remove('hidden');
+          return;
+        }
+
+        emptyEl.classList.add('hidden');
+        listEl.innerHTML = matches.map((item) => {
+          const isOpen = openIds.has(item.id);
+          return `
+            <article class="tactical-card ${isOpen ? 'is-open' : ''} overflow-hidden" data-faq-id="${escapeHtml(item.id)}">
+              <button
+                type="button"
+                aria-expanded="${isOpen ? 'true' : 'false'}"
+                data-toggle-faq="${escapeHtml(item.id)}"
+                class="w-full min-h-[56px] px-4 py-3.5 text-left flex items-center justify-between gap-3 cursor-pointer"
+              >
+                <div class="space-y-1 min-w-0">
+                  <span class="inline-block px-2 py-0.5 rounded bg-[#121316] border border-[#383d47] font-mono text-[9px] font-bold text-[#4ade80]">
+                    ${escapeHtml(item.categoryLabel)}
+                  </span>
+                  <h2 class="font-pixel text-xs sm:text-sm font-bold text-white leading-snug">
+                    ${escapeHtml(item.q)}
+                  </h2>
+                </div>
+                <span class="chevron-icon w-7 h-7 rounded bg-[#121316] border border-[#383d47] flex items-center justify-center font-mono text-xs text-[#cbd2d9] shrink-0" aria-hidden="true">
+                  ▼
+                </span>
+              </button>
+              <div class="${isOpen ? '' : 'hidden'} px-4 pb-4 pt-1 border-t border-[#2e323b]/80">
+                <p class="text-xs sm:text-sm text-[#cbd2d9] leading-relaxed whitespace-pre-line">${escapeHtml(item.a)}</p>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      listEl.addEventListener('click', (e) => {
+        const btn = e.target && e.target.closest('[data-toggle-faq]');
+        if (!btn) return;
+        const id = btn.getAttribute('data-toggle-faq');
+        if (openIds.has(id)) openIds.delete(id);
+        else openIds.add(id);
+        renderFaqList();
+      });
+
+      document.querySelectorAll('#faq-category-bar [data-cat]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedCategory = btn.getAttribute('data-cat') || 'ALL';
+          document.querySelectorAll('#faq-category-bar [data-cat]').forEach((b) => {
+            b.classList.toggle('is-active', b.getAttribute('data-cat') === selectedCategory);
+          });
+          renderFaqList();
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          searchQuery = e.target.value || '';
+          if (searchQuery.trim().length > 0) {
+            getFilteredEntries().forEach((m) => openIds.add(m.id));
+          }
+          renderFaqList();
+        });
+      }
+
+      if (clearBtn) {
+        clearBtn.addEventListener('click', () => {
+          searchQuery = '';
+          if (searchInput) searchInput.value = '';
+          renderFaqList();
+        });
+      }
+
+      document.getElementById('btn-expand-all').addEventListener('click', () => {
+        getFilteredEntries().forEach((item) => openIds.add(item.id));
+        renderFaqList();
+      });
+
+      document.getElementById('btn-collapse-all').addEventListener('click', () => {
+        openIds.clear();
+        renderFaqList();
+      });
+
+      document.getElementById('btn-reset-filters').addEventListener('click', () => {
+        selectedCategory = 'ALL';
+        searchQuery = '';
+        if (searchInput) searchInput.value = '';
+        document.querySelectorAll('#faq-category-bar [data-cat]').forEach((b) => {
+          b.classList.toggle('is-active', b.getAttribute('data-cat') === 'ALL');
+        });
+        renderFaqList();
+      });
+
+      renderFaqList();
+    })();
+  </script>
+</body>
+</html>

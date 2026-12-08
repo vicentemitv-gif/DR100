@@ -1,0 +1,34 @@
+# ============================================================================
+# DEAD RECKONING: 100-DAY SURVIVAL SIMULATOR — ROBOTS.TXT
+# Domain: https://deadreckoning100.gamer.gd/
+# ============================================================================
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /guide.html
+Allow: /faq.html
+Allow: /images/
+
+# Disallow internal backup or temporary paths if present
+Disallow: /tmp/
+Disallow: /private/
+
+# AI & Search Engine Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# XML Sitemap Reference
+Sitemap: https://deadreckoning100.gamer.gd/sitemap.xml

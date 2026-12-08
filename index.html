@@ -1,0 +1,2010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P85NHPKV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#121316" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Dead Reckoning" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="description" content="Dead Reckoning: 100-Day Survival Simulator — A free browser-based post-apocalyptic survival RPG. Survive 100 days in quarantined Sector 9 across 4 survivor archetypes, fortify your basecamp, scavenge overrun homes, and extract on Day 100." />
+  <meta name="keywords" content="Dead Reckoning, 100-Day Survival Simulator, browser survival RPG, post-apocalyptic game, free zombie survival game, real-time tactical survival, Sector 9" />
+  <title>Dead Reckoning: 100-Day Survival Simulator — Free Browser Post-Apocalyptic RPG</title>
+  <link rel="canonical" href="https://deadreckoning100.gamer.gd/" />
+
+  <!-- OpenGraph & Social Preview Metadata (Discord, Reddit, X, Facebook) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Dead Reckoning: 100-Day Survival Simulator" />
+  <meta property="og:title" content="Dead Reckoning: 100-Day Survival Simulator" />
+  <meta property="og:description" content="Can you survive 100 days in quarantined Sector 9? Choose from 4 archetypes, fortify your basecamp, scavenge overrun homes & extract at Helipad Charlie. Free in-browser RPG." />
+  <meta property="og:url" content="https://deadreckoning100.gamer.gd/" />
+  <meta property="og:image" content="https://deadreckoning100.gamer.gd/images/sector_9_map.jpeg" />
+  <meta property="og:image:alt" content="Sector 9 Tactical Map — Dead Reckoning: 100-Day Survival Simulator" />
+
+  <!-- Twitter / X Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dead Reckoning: 100-Day Survival Simulator" />
+  <meta name="twitter:description" content="Free browser-based 100-day post-apocalyptic survival RPG. 4 archetypes, real-time tactical combat, basecamp upgrades & weekly Vanguard Ladder challenges." />
+  <meta name="twitter:image" content="https://deadreckoning100.gamer.gd/images/sector_9_map.jpeg" />
+
+  <!-- Schema.org JSON-LD Structured Data for Google Rich Results & AI Answer Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "VideoGame",
+        "name": "Dead Reckoning: 100-Day Survival Simulator",
+        "alternateName": "Dead Reckoning 100",
+        "url": "https://deadreckoning100.gamer.gd/",
+        "image": "https://deadreckoning100.gamer.gd/images/logo.png",
+        "description": "A free-to-play browser-based post-apocalyptic survival RPG. Survive 100 days inside quarantined Sector 9 across 4 survivor archetypes, manage tactical ammunition pouches, fortify your basecamp, explore overrun residential homes, and extract on Day 100.",
+        "genre": [
+          "Survival RPG",
+          "Post-Apocalyptic Strategy",
+          "Real-Time Tactical",
+          "Zombie Survival"
+        ],
+        "gamePlatform": [
+          "Web Browser",
+          "Desktop",
+          "Mobile Web"
+        ],
+        "applicationCategory": "Game",
+        "operatingSystem": "Any (Web Browser)",
+        "playMode": "SinglePlayer",
+        "numberOfPlayers": {
+          "@type": "QuantitativeValue",
+          "minValue": 1,
+          "maxValue": 1
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Dead Reckoning: 100-Day Survival Simulator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dead Reckoning is a free browser-based post-apocalyptic survival RPG where players must survive 100 days inside quarantined Sector 9, managing daily action points, vitals, ammunition carriers, basecamp fortifications, and survivor alliances until extraction on Day 100."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Dead Reckoning require a download or account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Dead Reckoning runs directly in any desktop or mobile web browser with automatic local save slots and tamper-checked Vanguard Passport Codes for sharing leaderboard scores without an account."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What survivor classes are available in Dead Reckoning?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Players can deploy as one of four survivor archetypes: Field Medic (enhanced healing and infection cure), Urban Scavenger (stealth D20 bonuses and extra loot), Veteran Marksman (ranged damage and headshot criticals), or Combat Engineer (stronger basecamp fortifications and gear repair)."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="./images/icon.png" />
+  <link rel="apple-touch-icon" href="./images/icon.png" />
+  <link rel="dns-prefetch" href="https://deadreckoning100.gamer.gd" />
+  <link rel="preconnect" href="https://deadreckoning100.gamer.gd" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Play:wght@400;700&display=swap" rel="stylesheet" />
+  <link id="main-stylesheet" rel="stylesheet" href="styles.css" />
+  <link id="hud-stylesheet" rel="stylesheet" href="hud.css" />
+  <script>
+    (function autoResetClientCache() {
+      try {
+        if ('serviceWorker' in navigator && navigator.serviceWorker.getRegistrations) {
+          navigator.serviceWorker.getRegistrations().then(function (registrations) {
+            registrations.forEach(function (reg) {
+              reg.unregister();
+            });
+          }).catch(function () {});
+        }
+        if ('caches' in window && caches.keys) {
+          caches.keys().then(function (keys) {
+            return Promise.all(keys.map(function (key) {
+              return caches.delete(key);
+            }));
+          }).catch(function () {});
+        }
+        var bust = 'v4.5.0-20261206';
+        window.__DR_CACHE_BUST__ = bust;
+        var cssEl = document.getElementById('main-stylesheet');
+        if (cssEl) {
+          cssEl.href = 'styles.css?v=' + bust;
+        }
+        var hudCssEl = document.getElementById('hud-stylesheet');
+        if (hudCssEl) {
+          hudCssEl.href = 'hud.css?v=' + bust;
+        }
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body class="bg-[#121316] text-[#e4e7ec] min-h-screen min-h-[100dvh] overflow-x-hidden overscroll-y-none font-sans selection:bg-[#e4e7ec] selection:text-[#121316]">
+
+  <!-- FLAT MINIMALIST COMMAND BAR -->
+  <header class="bg-[#181a1f] border-b border-[#2e323b] sticky top-0 z-30 pt-[env(safe-area-inset-top)]">
+    <div class="max-w-7xl mx-auto px-2 sm:px-5 py-1.5 sm:py-2 flex items-center justify-between gap-1.5 sm:gap-2">
+      <div class="flex items-center gap-1.5 sm:gap-2 min-w-0 flex-1">
+        <div class="w-7 h-7 sm:w-8 sm:h-8 bg-[#121316] border border-[#383d47] p-0.5 flex items-center justify-center shrink-0 overflow-hidden">
+          <img id="header-emblem-img" src="./images/icon.png" alt="Dead Reckoning Emblem"
+            class="w-full h-full object-contain" />
+        </div>
+        <h1 class="font-pixel text-[11px] sm:text-sm font-bold text-[#e4e7ec] tracking-wider uppercase truncate hidden sm:block">
+          DEAD RECKONING <span class="text-[#9ca3af] hidden md:inline">// 100 DAYS</span>
+        </h1>
+        <button id="btn-open-changelog" type="button" title="View Version & Patch Log"
+          class="px-1.5 sm:px-2 py-0.5 bg-[#121316] hover:bg-[#2a2e37] border border-[#383d47] font-mono text-[9px] sm:text-[10px] font-bold text-[#cbd2d9] shrink-0 transition cursor-pointer">
+          <span id="header-build-version">v4.5.0</span>
+        </button>
+      </div>
+
+      <div class="flex items-center gap-1 sm:gap-2 shrink-0">
+        <a id="nav-link-guide" href="guide.html" title="Open 100-Day Walkthrough & Tactical Field Guide"
+          class="pixel-btn min-w-[38px] min-h-[38px] sm:min-w-[44px] sm:min-h-[44px] px-2 sm:px-2.5 py-1 font-pixel text-[11px] text-[#4ade80] hover:text-white inline-flex items-center justify-center gap-1">
+          <span>📖</span>
+          <span class="hidden sm:inline">GUIDE</span>
+        </a>
+        <a id="nav-link-faq" href="faq.html" title="Open Sector 9 Frequently Asked Questions & Field Manual"
+          class="pixel-btn min-w-[38px] min-h-[38px] sm:min-w-[44px] sm:min-h-[44px] px-2 sm:px-2.5 py-1 font-pixel text-[11px] text-[#cbd2d9] hover:text-white inline-flex items-center justify-center gap-1">
+          <span>❓</span>
+          <span class="hidden sm:inline">FAQ</span>
+        </a>
+        <button id="btn-open-ladder" type="button" title="Open Zero-Database Vanguard Ladder & Weekly Seed"
+          class="pixel-btn min-w-[38px] min-h-[38px] sm:min-w-[44px] sm:min-h-[44px] px-2 sm:px-2.5 py-1 font-pixel text-[11px] text-[#fbbf24] border-[#f59e0b]/60 flex items-center justify-center gap-1">
+          <span>🏆</span>
+          <span class="hidden sm:inline">LADDER</span>
+        </button>
+        <button id="btn-toggle-floating-loot" type="button" title="Toggle Draggable Supply & Loot Log Window [Hotkey: L]"
+          class="hidden pixel-btn min-h-[44px] px-2.5 py-1 font-pixel text-[11px] items-center gap-1.5">
+          <span>📦 LOOT LOG</span>
+          <span id="header-loot-count" class="px-1.5 py-0.5 bg-[#121316] font-mono text-[10px] text-[#cbd2d9]">0</span>
+          <span class="kbd-badge">L</span>
+        </button>
+        <button id="btn-save-run" type="button" title="Save Current Expedition" class="hidden pixel-btn min-w-[38px] min-h-[38px] sm:min-w-[44px] sm:min-h-[44px] px-2 sm:px-3 py-1 font-pixel text-[11px] items-center justify-center gap-1.5">
+          <span>💾</span>
+          <span class="hidden sm:inline">SAVE</span>
+        </button>
+        <button id="btn-sound-toggle" type="button" aria-label="Toggle Sound Effects" class="pixel-btn min-w-[38px] min-h-[38px] sm:min-w-[44px] sm:min-h-[44px] px-2 sm:px-3 py-1 font-pixel text-[11px] flex items-center justify-center gap-1.5">
+          <span id="sound-icon">🔊</span>
+          <span id="sound-label" class="hidden sm:inline">SFX: ON</span>
+        </button>
+        <button id="btn-abort-run" type="button" title="Abort Current Expedition" class="hidden pixel-btn min-w-[38px] min-h-[38px] sm:min-w-[44px] sm:min-h-[44px] px-2 sm:px-3 py-1 font-pixel text-[11px] items-center justify-center gap-1">
+          ✕ <span class="hidden sm:inline">ABORT</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- TOAST NOTIFICATIONS -->
+  <div id="toast-container" aria-live="polite" class="fixed top-12 sm:top-14 left-2.5 right-2.5 sm:left-auto sm:right-3 z-50 flex flex-col gap-1.5 pointer-events-none sm:max-w-sm"></div>
+
+  <!-- SECTOR 9 BOOT & SKELETON LOADING OVERLAY -->
+  <div id="dr-boot-loader" role="status" aria-live="polite" class="fixed inset-0 z-50 bg-[#121316] flex flex-col items-center justify-center p-4 transition-opacity duration-300">
+    <div class="max-w-xl w-full pixel-panel p-4 sm:p-6 space-y-4 border border-[#383d47]">
+      <div class="flex items-center justify-between gap-2 border-b border-[#2e323b] pb-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 bg-[#121316] border border-[#828f78] flex items-center justify-center font-pixel text-xs font-bold text-[#4ade80] animate-pulse">
+            S9
+          </div>
+          <div>
+            <div class="font-pixel text-xs sm:text-sm font-bold text-white uppercase tracking-wider">SECTOR 9 // TACTICAL UPLINK</div>
+            <div id="dr-boot-status-text" class="font-mono text-[10px] text-[#9ca3af]">INITIALIZING QUARANTINE TELEMETRY...</div>
+          </div>
+        </div>
+        <span id="dr-boot-pct" class="px-2 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-xs font-bold text-[#4ade80]">0%</span>
+      </div>
+
+      <div class="w-full h-2 bg-[#121316] border border-[#2e323b] overflow-hidden">
+        <div id="dr-boot-progress-bar" class="h-full bg-[#4ade80] transition-all duration-150" style="width: 4%;"></div>
+      </div>
+
+      <!-- SKELETON DOSSIER & RADAR PLACEHOLDERS -->
+      <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 pt-1">
+        <div class="sm:col-span-7 space-y-2">
+          <div class="dr-skeleton h-8 w-full"></div>
+          <div class="dr-skeleton h-14 w-full"></div>
+          <div class="dr-skeleton h-14 w-full"></div>
+          <div class="dr-skeleton h-14 w-full"></div>
+        </div>
+        <div class="sm:col-span-5 space-y-2">
+          <div class="dr-skeleton h-32 w-full"></div>
+          <div class="dr-skeleton h-10 w-full"></div>
+          <div class="dr-skeleton h-10 w-full"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING SURVIVOR ROSTER SPEECH BUBBLE (COMIC-BOOK THEME, DYNAMICALLY ALIGNED TO SURVIVOR PORTRAIT) -->
+  <div id="roster-speech-bubble" role="status" aria-live="polite"
+    class="hidden comic-speech-bubble fixed left-3 sm:left-6 top-[104px] z-50 w-[min(22rem,calc(100vw-1.5rem))] px-3.5 py-2.5 pointer-events-none shadow-2xl">
+    <div id="roster-speech-tag" class="font-pixel text-[10px] font-bold uppercase tracking-wider">💬 SURVIVOR</div>
+    <div id="roster-speech-text" class="font-sans text-xs font-semibold leading-snug mt-0.5">"Ready for Sector 9."</div>
+  </div>
+
+  <!-- VISIBLE D20 ROLLING DICE OVERLAY -->
+  <div id="d20-roll-overlay" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/80 pointer-events-none px-4">
+    <div id="d20-roll-card" class="pixel-panel p-5 text-center max-w-sm w-full border border-[#6b7280] bg-[#181a1f]">
+      <div class="flex items-center justify-between text-xs font-pixel text-[#cbd2d9] mb-2">
+        <span id="d20-roll-type">D20 SKILL CHECK</span>
+        <span id="d20-roll-dc" class="text-[#e4e7ec]">TARGET DC 11</span>
+      </div>
+      <div id="d20-die-stage" class="relative w-24 h-24 mx-auto my-2 flex items-center justify-center">
+        <svg id="d20-die-svg" viewBox="0 0 100 100" class="w-full h-full">
+          <polygon id="d20-outer-poly" points="50,3 94,27 94,73 50,97 6,73 6,27" fill="#1f2229" stroke="#e4e7ec" stroke-width="3" />
+          <polygon points="50,15 82,34 82,66 50,85 18,66 18,34" fill="#121316" stroke="#9ca3af" stroke-width="1.5" />
+          <line x1="50" y1="3" x2="50" y2="15" stroke="#e4e7ec" stroke-width="1.5" />
+          <line x1="94" y1="27" x2="82" y2="34" stroke="#e4e7ec" stroke-width="1.5" />
+          <line x1="94" y1="73" x2="82" y2="66" stroke="#e4e7ec" stroke-width="1.5" />
+          <line x1="50" y1="97" x2="50" y2="85" stroke="#e4e7ec" stroke-width="1.5" />
+          <line x1="6" y1="73" x2="18" y2="66" stroke="#e4e7ec" stroke-width="1.5" />
+          <line x1="6" y1="27" x2="18" y2="34" stroke="#e4e7ec" stroke-width="1.5" />
+        </svg>
+        <span id="d20-die-number" class="absolute font-pixel text-2xl font-bold text-white select-none">20</span>
+      </div>
+      <div id="d20-roll-formula" class="font-mono text-xs text-[#e4e7ec] mt-1.5">Rolled 20 (+0) = 20 vs DC 11</div>
+      <div id="d20-roll-verdict" class="mt-2.5 inline-block px-3 py-1 font-pixel text-xs font-bold uppercase bg-[#121316] border border-[#6b7280] text-white">
+        PASSED
+      </div>
+    </div>
+  </div>
+
+  <main class="max-w-7xl mx-auto px-2 sm:px-5 py-2 sm:py-4 pb-28 lg:pb-6">
+
+    <!-- ==================== SCREEN 1: START GATE + SURVIVOR DOSSIER SETUP ==================== -->
+    <section id="screen-setup" class="max-w-6xl mx-auto w-full pb-24 lg:pb-0 space-y-3">
+      <div class="pixel-panel overflow-hidden">
+        <!-- CENTER-ALIGNED FULL-WIDTH BANNER FITTING WITH ATMOSPHERIC EDGE BLEND -->
+        <div class="relative w-full h-36 sm:h-48 lg:h-56 bg-[#121316] border-b border-[#2e323b] overflow-hidden shrink-0 flex items-center justify-center">
+          <img src="./images/logo.png" alt="Dead Reckoning: Can You Survive For 100 Days?"
+            class="w-full h-full object-cover object-center mx-auto block" />
+          <div class="absolute inset-0 bg-gradient-to-r from-[#121316]/75 via-transparent to-[#121316]/75 pointer-events-none"></div>
+          <div class="absolute inset-x-0 bottom-0 h-8 bg-gradient-to-t from-[#121316]/85 to-transparent pointer-events-none"></div>
+        </div>
+
+        <div class="bg-[#1f2229] border-b border-[#2e323b] px-3 sm:px-4 py-1.5 flex flex-wrap items-center justify-between gap-2 shrink-0">
+          <span id="setup-stage-label" class="font-pixel text-[11px] sm:text-xs text-[#e4e7ec] uppercase tracking-wider">SECTOR 9 // EXPEDITION START GATE</span>
+          <div class="flex items-center gap-1.5 sm:gap-2">
+            <button id="btn-back-to-start-gate" type="button" class="hidden min-h-[38px] px-2.5 py-1 bg-[#121316] hover:bg-[#2a2e37] border border-[#383d47] font-pixel text-[10px] text-[#cbd2d9] hover:text-white uppercase cursor-pointer inline-flex items-center gap-1">
+              <span>← START GATE</span>
+            </button>
+            <button id="btn-randomize-operative" type="button" title="Randomize Callsign, Archetype & Starting Sector"
+              class="hidden min-h-[38px] px-2.5 py-1 bg-[#121316] hover:bg-[#2a2e37] border border-[#828f78] font-pixel text-[10px] text-[#4ade80] uppercase cursor-pointer items-center gap-1">
+              <span>🎲 RANDOMIZE ALL</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 0: START GATE (NEW GAME VS LOAD EXISTING RUN) -->
+        <div id="setup-start-gate" class="p-4 sm:p-6 space-y-4">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
+            <!-- NEW GAME CARD -->
+            <button id="btn-gate-new-game" type="button"
+              class="pixel-subpanel hover:bg-[#262a33] border border-[#828f78] p-5 text-left flex flex-col justify-between gap-4 transition cursor-pointer group">
+              <div class="space-y-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2 py-0.5 bg-[#293327] border border-[#828f78] font-pixel text-[10px] font-bold text-[#4ade80] uppercase">FRESH DEPLOYMENT</span>
+                  <span class="font-mono text-[10px] text-[#9ca3af]">DAYS 1–100</span>
+                </div>
+                <h2 class="font-pixel text-base sm:text-lg font-bold text-white uppercase group-hover:text-[#4ade80] transition">
+                  ▶ NEW GAME
+                </h2>
+                <p class="font-sans text-xs sm:text-sm text-[#cbd2d9] leading-relaxed">
+                  Select your survivor callsign, choose from 4 specialist archetypes, and pick your insertion &amp; Home Basecamp sector in Sector 9.
+                </p>
+              </div>
+              <div class="font-mono text-[11px] text-[#4ade80] pt-2 border-t border-[#2e323b] flex items-center justify-between">
+                <span>ROSTER &amp; SECTOR SETUP</span>
+                <span>NEXT →</span>
+              </div>
+            </button>
+
+            <!-- LOAD EXISTING RUN CARD -->
+            <div id="gate-load-save-card"
+              class="pixel-subpanel border border-[#383d47] p-5 flex flex-col justify-between gap-4">
+              <div class="space-y-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span id="gate-save-status-badge" class="px-2 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-[10px] font-bold text-[#9ca3af] uppercase">
+                    SLOT 1 // NO SAVE FOUND
+                  </span>
+                  <span id="gate-save-time-badge" class="font-mono text-[10px] text-[#9ca3af]">LOCAL STORAGE</span>
+                </div>
+                <h2 class="font-pixel text-base sm:text-lg font-bold text-white uppercase">
+                  💾 LOAD EXISTING RUN
+                </h2>
+                <p id="gate-save-summary-text" class="font-sans text-xs sm:text-sm text-[#9ca3af] leading-relaxed">
+                  No active expedition is currently saved in Save Slot 1. Start a New Game to begin your 100-day survival run.
+                </p>
+              </div>
+              <div id="gate-save-actions" class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-2 border-t border-[#2e323b]">
+                <button id="btn-gate-load-save" type="button" disabled
+                  class="pixel-btn min-h-[44px] px-3 py-2 font-pixel text-xs font-bold uppercase opacity-50 cursor-not-allowed">
+                  ▶ LOAD SAVE SLOT 1
+                </button>
+                <button id="btn-gate-erase-save" type="button" disabled
+                  class="pixel-btn min-h-[44px] px-3 py-2 font-pixel text-xs uppercase opacity-50 cursor-not-allowed">
+                  ✕ ERASE SLOT
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- LEGACY BANNER KEPT HIDDEN FOR COMPATIBILITY WITH SAVE SYSTEM -->
+        <div id="resume-save-banner" class="hidden">
+          <span id="resume-save-timestamp"></span>
+          <span id="resume-save-summary"></span>
+          <button id="btn-resume-save" type="button" class="hidden">▶ RESUME SLOT 1</button>
+          <button id="btn-discard-save" type="button" class="hidden">✕ ERASE SLOT</button>
+        </div>
+
+        <!-- STEP 1–3: SURVIVOR ROSTER & STARTING LOCATION (SHOWN WHEN PLAYER SELECTS NEW GAME) -->
+        <div id="setup-body-grid" class="hidden p-3 sm:p-4 lg:p-3.5 grid-cols-1 lg:grid-cols-12 gap-3.5 sm:gap-4 items-start">
+          <!-- STEP 1 & 2 (LEFT COLUMN): CALLSIGN & INLINE ACCORDION ARCHETYPE ROSTER -->
+          <div id="setup-left-col" class="lg:col-span-6 space-y-3 lg:pr-1">
+            <div>
+              <div class="flex items-center justify-between mb-1">
+                <label for="input-survivor-name" class="font-pixel text-xs text-[#cbd2d9] uppercase">
+                  1. SURVIVOR CALLSIGN
+                </label>
+                <span class="font-mono text-[10px] text-[#9ca3af]">MAX 20 CHARS</span>
+              </div>
+              <div class="flex gap-2">
+                <input id="input-survivor-name" type="text" maxlength="20" value="Mercer"
+                  class="flex-1 min-h-[48px] lg:min-h-[38px] bg-[#121316] border border-[#383d47] px-3 py-1 font-mono text-base sm:text-sm text-white focus:outline-none focus:border-[#e4e7ec]"
+                  placeholder="Enter survivor name..." />
+                <button id="btn-random-callsign" type="button" title="Randomize Callsign" aria-label="Randomize Callsign"
+                  class="pixel-btn min-h-[48px] lg:min-h-[38px] min-w-[48px] px-2.5 font-pixel text-sm shrink-0">
+                  🎲
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <span class="font-pixel text-xs text-[#cbd2d9] uppercase">2. SELECT SURVIVOR ARCHETYPE</span>
+                <span class="font-mono text-[10px] text-[#9ca3af] hidden lg:inline">[1–4] or [↑/↓]</span>
+              </div>
+              <div id="archetype-grid" role="radiogroup" aria-label="Survivor Archetype" class="grid grid-cols-1 gap-2">
+                <button type="button" data-arch="medic" aria-pressed="true" class="arch-card-btn min-h-[70px] p-2.5 lg:p-2 text-left border transition bg-[#262a33] border-[#e4e7ec]">
+                  <div class="flex items-start gap-2.5">
+                    <img data-arch-thumb="medic" src="./images/thumb/medic-thumb.png" alt="Field Medic" class="w-12 h-12 lg:w-10 lg:h-10 shrink-0 bg-[#121316] border border-[#383d47] object-cover object-top" />
+                    <div class="flex-1 min-w-0">
+                      <div class="flex items-center justify-between gap-1.5">
+                        <span class="font-pixel text-xs sm:text-sm font-bold text-white uppercase truncate"><span class="kbd-badge hidden lg:inline-flex mr-1.5">1</span>Field Medic</span>
+                        <span class="px-1.5 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-[9px] text-[#4ade80] shrink-0">SURVIVAL // HEALER</span>
+                      </div>
+                      <p class="font-sans text-xs text-[#cbd2d9] mt-0.5 leading-snug">Trauma surgeon. Medkits heal +15 HP &amp; cure +10% more infection. Carries 5 Meds.</p>
+                      <div class="font-mono text-[10px] text-[#9ca3af] mt-1">+15 Med Heal • -10% Extra Inf Cure</div>
+                    </div>
+                  </div>
+                  <div data-arch-inline-dossier="medic" class="mt-2.5 pt-2.5 border-t border-[#383d47] space-y-1.5 text-left"></div>
+                </button>
+                <button type="button" data-arch="scavenger" aria-pressed="false" class="arch-card-btn min-h-[70px] p-2.5 lg:p-2 text-left border transition bg-[#1f2229] border-[#2e323b] hover:border-[#6b7280]">
+                  <div class="flex items-start gap-2.5">
+                    <img data-arch-thumb="scavenger" src="./images/thumb/scavenger-thumb.png" alt="Urban Scavenger" class="w-12 h-12 lg:w-10 lg:h-10 shrink-0 bg-[#121316] border border-[#383d47] object-cover object-top" />
+                    <div class="flex-1 min-w-0">
+                      <div class="flex items-center justify-between gap-1.5">
+                        <span class="font-pixel text-xs sm:text-sm font-bold text-white uppercase truncate"><span class="kbd-badge hidden lg:inline-flex mr-1.5">2</span>Urban Scavenger</span>
+                        <span class="px-1.5 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-[9px] text-[#fbbf24] shrink-0">STEALTH // LOOTER</span>
+                      </div>
+                      <p class="font-sans text-xs text-[#cbd2d9] mt-0.5 leading-snug">Agile courier. +4 Stealth/Evade D20, +1 Food/Scrap loot, starts with Archery Quiver.</p>
+                      <div class="font-mono text-[10px] text-[#9ca3af] mt-1">+4 Stealth/Evade D20 • +1 Loot Bonus</div>
+                    </div>
+                  </div>
+                  <div data-arch-inline-dossier="scavenger" class="hidden mt-2.5 pt-2.5 border-t border-[#383d47] space-y-1.5 text-left"></div>
+                </button>
+                <button type="button" data-arch="veteran" aria-pressed="false" class="arch-card-btn min-h-[70px] p-2.5 lg:p-2 text-left border transition bg-[#1f2229] border-[#2e323b] hover:border-[#6b7280]">
+                  <div class="flex items-start gap-2.5">
+                    <img data-arch-thumb="veteran" src="./images/thumb/marksman-thumb.png" alt="Veteran Marksman" class="w-12 h-12 lg:w-10 lg:h-10 shrink-0 bg-[#121316] border border-[#383d47] object-cover object-top" />
+                    <div class="flex-1 min-w-0">
+                      <div class="flex items-center justify-between gap-1.5">
+                        <span class="font-pixel text-xs sm:text-sm font-bold text-white uppercase truncate"><span class="kbd-badge hidden lg:inline-flex mr-1.5">3</span>Veteran Marksman</span>
+                        <span class="px-1.5 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-[9px] text-[#38bdf8] shrink-0">BALLISTICS // DPS</span>
+                      </div>
+                      <p class="font-sans text-xs text-[#cbd2d9] mt-0.5 leading-snug">3rd Recon sharpshooter. +8 Ranged DMG, +3 Headshot D20, carries 2 Rifle Mags.</p>
+                      <div class="font-mono text-[10px] text-[#9ca3af] mt-1">+8 Ranged DMG • +3 Headshot D20</div>
+                    </div>
+                  </div>
+                  <div data-arch-inline-dossier="veteran" class="hidden mt-2.5 pt-2.5 border-t border-[#383d47] space-y-1.5 text-left"></div>
+                </button>
+                <button type="button" data-arch="engineer" aria-pressed="false" class="arch-card-btn min-h-[70px] p-2.5 lg:p-2 text-left border transition bg-[#1f2229] border-[#2e323b] hover:border-[#6b7280]">
+                  <div class="flex items-start gap-2.5">
+                    <img data-arch-thumb="engineer" src="./images/thumb/engineer-thumb.png" alt="Combat Engineer" class="w-12 h-12 lg:w-10 lg:h-10 shrink-0 bg-[#121316] border border-[#383d47] object-cover object-top" />
+                    <div class="flex-1 min-w-0">
+                      <div class="flex items-center justify-between gap-1.5">
+                        <span class="font-pixel text-xs sm:text-sm font-bold text-white uppercase truncate"><span class="kbd-badge hidden lg:inline-flex mr-1.5">4</span>Combat Engineer</span>
+                        <span class="px-1.5 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-[9px] text-[#fb923c] shrink-0">FORTIFY // TANK</span>
+                      </div>
+                      <p class="font-sans text-xs text-[#cbd2d9] mt-0.5 leading-snug">Grid specialist. +10 Fortify Defense, +15% Gear Repair, +5 Melee DMG, 6 Scrap.</p>
+                      <div class="font-mono text-[10px] text-[#9ca3af] mt-1">+10 Fortify Def • +5 Melee DMG</div>
+                    </div>
+                  </div>
+                  <div data-arch-inline-dossier="engineer" class="hidden mt-2.5 pt-2.5 border-t border-[#383d47] space-y-1.5 text-left"></div>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 3 (RIGHT COLUMN): INSERTION SECTOR 9 & BASECAMP ANCHOR -->
+          <div id="setup-right-col" class="lg:col-span-6 pixel-subpanel p-3 sm:p-3.5 space-y-3">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-pixel text-xs text-[#cbd2d9] uppercase">3. INSERTION &amp; HOME BASECAMP SECTOR</span>
+                <span id="setup-mini-map-label" class="font-mono text-[10px] text-[#4ade80] truncate">ST. MERCY CLINIC (4 ROUTES)</span>
+              </div>
+
+              <!-- Hidden select kept for compatibility -->
+              <select id="select-start-location" class="hidden" aria-hidden="true">
+                <option value="st_mercy_clinic">St. Mercy Triage Clinic</option>
+                <option value="rooftop_skyline">Skyline Rooftop Relay</option>
+                <option value="pier4_checkpoint">Pier 4 Harbor Checkpoint</option>
+                <option value="iron_fab_bay">Ironworks Fabrication Bay</option>
+                <option value="subway_concourse">Silver-Line Subway Vault</option>
+              </select>
+
+              <!-- Touch cards + compact Sector 9 node radar -->
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 items-stretch">
+                <div id="start-location-cards" class="sm:col-span-8 grid grid-cols-1 gap-1.5"></div>
+                <div class="sm:col-span-4 bg-[#121316] border border-[#2e323b] p-2 flex flex-col justify-between min-h-[110px]">
+                  <div class="flex items-center justify-between font-mono text-[9px] text-[#9ca3af]">
+                    <span>RADAR</span>
+                    <span class="text-[#4ade80]">🏕️ BASE</span>
+                  </div>
+                  <svg id="setup-mini-map-svg" viewBox="0 0 100 100" class="w-full h-24 my-0.5"></svg>
+                  <div class="font-mono text-[9px] text-[#cbd2d9] text-center">● BASECAMP • ◆ ADJ</div>
+                </div>
+              </div>
+
+              <div id="setup-zone-hint" class="font-mono text-[11px] text-[#9ca3af] leading-snug">
+                Deploys onto the Sector 9 Map at St. Mercy &amp; anchors your Home Basecamp here.
+              </div>
+            </div>
+
+            <!-- PROLOGUE TOGGLE & DESKTOP DEPLOY CTA -->
+            <div class="pt-1 border-t border-[#2e323b] space-y-2">
+              <label class="flex items-center gap-2.5 font-mono text-xs text-[#cbd2d9] cursor-pointer select-none min-h-[40px]">
+                <input id="chk-skip-prologue" type="checkbox" class="w-4 h-4 accent-[#828f78] cursor-pointer" />
+                <span>Skip Day 00 Insertion Prologue (Deploy directly to Day 1)</span>
+              </label>
+              <button id="btn-start-run" type="button" class="hidden lg:flex w-full min-h-[44px] pixel-btn-primary py-2.5 px-4 font-pixel text-sm font-bold uppercase tracking-wider items-center justify-center">
+                ▶ BEGIN DAY 1 EXPEDITION <span class="kbd-badge ml-2">ENTER</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CRAWL-FRIENDLY SEMANTIC FIELD MANUAL & GAME OVERVIEW (SEO & AI DISCOVERABILITY) -->
+      <details class="pixel-panel overflow-hidden">
+        <summary class="bg-[#181a1f] hover:bg-[#1f2229] px-3 sm:px-4 py-3 cursor-pointer flex items-center justify-between gap-2 font-pixel text-xs text-[#cbd2d9] uppercase select-none">
+          <span>📖 SECTOR 9 FIELD MANUAL &amp; SURVIVAL GUIDE (GAME OVERVIEW)</span>
+          <div class="flex items-center gap-2">
+            <a href="guide.html" class="px-2 py-0.5 bg-[#121316] border border-[#383d47] font-pixel text-[10px] text-[#4ade80] hover:text-white">📖 WALKTHROUGH</a>
+            <a href="faq.html" class="px-2 py-0.5 bg-[#293327] border border-[#828f78] font-pixel text-[10px] text-white hover:bg-[#344231]">❓ FULL FAQ</a>
+            <span class="font-mono text-[10px] text-[#9ca3af] hidden sm:inline">FREE BROWSER SURVIVAL RPG • NO DOWNLOAD</span>
+          </div>
+        </summary>
+        <article class="p-4 sm:p-5 bg-[#121316] border-t border-[#2e323b] space-y-3 font-sans text-xs sm:text-sm text-[#cbd2d9] leading-relaxed">
+          <h2 class="font-pixel text-sm font-bold text-white uppercase">About Dead Reckoning: 100-Day Survival Simulator</h2>
+          <p>
+            <strong>Dead Reckoning: 100-Day Survival Simulator</strong> is a free-to-play, browser-based post-apocalyptic survival RPG set inside quarantined <strong>Sector 9</strong>. With evacuation locked down for 100 days, every daily Action Point (AP) drives a dynamic Day and Night cycle across 10 interconnected urban districts—from <em>St. Mercy Triage Clinic</em> and <em>Skyline Rooftop Relay</em> to unlockable high-security zones and <em>Extraction Helipad Charlie</em> on Day 100.
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1">
+            <div class="pixel-subpanel p-3 space-y-1">
+              <h3 class="font-pixel text-xs font-bold text-white uppercase">4 Tactical Survivor Classes</h3>
+              <p class="text-xs text-[#9ca3af]">
+                Deploy as a <strong>Field Medic</strong> (+15 Med Heal, 5 Medkit capacity), <strong>Urban Scavenger</strong> (+4 Stealth/Evade D20, Archery Quiver), <strong>Veteran Marksman</strong> (+8 Ranged DMG, +3 Crit D20, 2 Rifle Mags), or <strong>Combat Engineer</strong> (+10 Fortify Defense, +15% Repair).
+              </p>
+            </div>
+            <div class="pixel-subpanel p-3 space-y-1">
+              <h3 class="font-pixel text-xs font-bold text-white uppercase">Basecamp HQ &amp; Fog-of-War</h3>
+              <p class="text-xs text-[#9ca3af]">
+                Anchor your <strong>Home Basecamp HQ (Lv. 1–10)</strong>, construct <em>Hydroponics</em>, <em>Munitions Presses</em>, and <em>Recon Drone Bays</em>, explore residential homes room-by-room, and defend airtight storage caches against real-time multi-wave nightfall hordes.
+              </p>
+            </div>
+            <div class="pixel-subpanel p-3 space-y-1">
+              <h3 class="font-pixel text-xs font-bold text-white uppercase">Zero-Server Vanguard Ladder</h3>
+              <p class="text-xs text-[#9ca3af]">
+                Compete worldwide on synchronized UTC <strong>Weekly Seed Directives</strong> and share tamper-checked <strong>Vanguard Passport Codes</strong> and <code>#rival=</code> challenge links with zero account or database required.
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-[#2e323b]">
+            <a href="guide.html" class="px-3 py-1.5 bg-[#293327] hover:bg-[#344231] border border-[#828f78] font-pixel text-xs font-bold text-white uppercase">📖 100-DAY WALKTHROUGH &amp; FIELD GUIDE</a>
+            <a href="faq.html" class="px-3 py-1.5 bg-[#181a1f] hover:bg-[#262a33] border border-[#383d47] font-pixel text-xs text-[#cbd2d9] hover:text-white uppercase">❓ SECTOR 9 FAQ &amp; PIN HELP</a>
+          </div>
+        </article>
+      </details>
+
+      <!-- STICKY MOBILE THUMB-ZONE DEPLOY BAR (< 1024PX) -->
+      <div id="setup-mobile-deploy-bar" class="hidden lg:hidden fixed bottom-0 inset-x-0 z-30 bg-[#121316]/95 backdrop-blur-sm border-t border-[#383d47] p-2.5 pb-[calc(0.625rem+env(safe-area-inset-bottom))]">
+        <button id="btn-mobile-start-run" type="button" class="w-full min-h-[52px] pixel-btn-primary px-3 py-2 font-pixel text-xs font-bold uppercase tracking-wider truncate shadow-xl">
+          ▶ DEPLOY MERCER • FIELD MEDIC (ST. MERCY CLINIC)
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 2: ACTIVE GAMEPLAY ==================== -->
+    <section id="screen-game" data-mobile-view="scene" class="hidden space-y-2 sm:space-y-3">
+
+      <!-- STICKY TELEMETRY, LIVE ECG & THREAT STRIP -->
+      <div id="sticky-telemetry-bar" class="pixel-panel sticky top-[46px] sm:top-[50px] lg:static z-20 px-2 sm:px-3.5 py-1.5 sm:py-2 bg-[#181a1f]/95 backdrop-blur-sm">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-1.5 md:gap-3 items-center">
+          <!-- LEFT: SURVIVOR PORTRAIT + BLEEDING BADGE + 100-DAY CAMPAIGN BAR -->
+          <div class="md:col-span-6 flex items-center gap-2 sm:gap-2.5 min-w-0 relative">
+            <div class="relative shrink-0">
+              <div id="sticky-portrait-frame" class="w-9 h-9 sm:w-11 sm:h-11 bg-[#121316] border border-[#383d47] overflow-hidden relative transition-colors">
+                <img id="sticky-portrait-img" src="./images/thumb/medic-thumb.png" alt="Active Survivor Roster Visual" class="w-full h-full object-cover object-top block" />
+              </div>
+              <button id="roster-injury-badge" type="button"
+                title="Active Bleeding — Tap to Dress Wound (-1 Scrap)"
+                class="hidden -top-1.5 -right-1.5 absolute z-30 min-w-[28px] h-[22px] px-1 flex items-center justify-center bg-[#e4e7ec] border border-[#121316] font-mono text-[8px] font-bold leading-none text-[#121316] animate-pulse">
+                BLD
+              </button>
+            </div>
+            <div class="flex-1 min-w-0 space-y-1">
+              <div class="flex items-center justify-between gap-1 text-[10px] sm:text-xs font-pixel">
+                <div class="flex items-center gap-1 sm:gap-1.5 min-w-0 flex-wrap">
+                  <span id="badge-day" class="px-1.5 py-0.5 bg-[#e4e7ec] text-[#121316] font-bold shrink-0">DAY 1/100</span>
+                  <span id="badge-daily-ap" title="Daily Action Points (5 per day)" class="px-1.5 py-0.5 bg-[#121316] border border-[#383d47] text-[10px] text-white font-bold shrink-0">AP 5/5</span>
+                  <span id="badge-time-of-day" title="Dynamic Day & Night Cycle driven by your actions" class="px-1.5 py-0.5 bg-[#121316] border border-[#383d47] text-[10px] text-[#e4e7ec] font-bold shrink-0">🌅 DAWN 06:00</span>
+                  <span id="badge-temperature" title="Ambient Temperature — Affects Vitals & Firearms" class="px-1.5 py-0.5 bg-[#121316] border border-[#383d47] text-[10px] text-[#cbd2d9] font-bold shrink-0">CLR 21°C</span>
+                  <span id="badge-survivor" class="text-[#cbd2d9] truncate hidden xl:inline">Mercer • Field Medic</span>
+                </div>
+                <span id="badge-difficulty-phase" class="px-1.5 py-0.5 bg-[#121316] border border-[#2e323b] text-[9px] text-[#9ca3af] shrink-0 hidden sm:inline">ERA I</span>
+              </div>
+              <div class="w-full h-1.5 bg-[#121316] border border-[#2e323b] overflow-hidden">
+                <div id="day-progress-fill" class="stat-bar-fill h-full bg-[#e4e7ec]" style="width: 1%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: BIOMETRIC ECG MONITOR & BIOHAZARD THREAT -->
+          <div class="md:col-span-6 grid grid-cols-12 gap-1.5 sm:gap-2 items-center">
+            <div class="col-span-6 md:border-l md:border-[#2e323b] md:pl-3 flex items-center gap-1.5 sm:gap-2 bg-[#121316] border border-[#2e323b] px-2 py-1">
+              <canvas id="hud-ecg-canvas" width="160" height="20" class="h-3.5 sm:h-5 w-full flex-1 block"></canvas>
+              <span id="hud-ecg-bpm" class="font-mono text-[10px] sm:text-xs font-bold shrink-0">74 BPM</span>
+            </div>
+
+            <div class="col-span-6 md:border-l md:border-[#2e323b] md:pl-3 space-y-1">
+              <div class="flex items-center justify-between gap-1 text-[10px] font-pixel">
+                <span id="threat-gauge-label" class="text-[#4ade80] font-bold truncate">THREAT 15%</span>
+                <span id="overnight-forecast-badge" title="Overnight Ration & Water Upkeep" class="font-mono text-[9px] text-[#9ca3af] shrink-0 hidden sm:inline">UPKP -1F/-1W</span>
+              </div>
+              <div class="w-full h-1.5 bg-[#121316] border border-[#2e323b] overflow-hidden">
+                <div id="bar-threat" class="stat-bar-fill h-full bg-[#22c55e]" style="width: 15%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STICKY MOBILE QUICK-SUPPLY STRIP (1-TAP CONSUMABLES RIGHT UNDER TELEMETRY ON PHONES/TABLETS) -->
+      <div id="mobile-ops-quick-supplies" class="lg:hidden sticky top-[106px] sm:top-[114px] z-10 grid grid-cols-4 gap-1.5 text-center bg-[#121316]/95 backdrop-blur-sm py-1">
+        <button id="mob-quick-eat-btn" type="button" data-action="mob-quick-eat" class="pixel-panel min-h-[46px] py-1 px-1 flex flex-col items-center justify-center active:bg-[#262a33]">
+          <span class="font-pixel text-[9px] text-[#9ca3af]">🥫 EAT</span>
+          <span id="mob-inv-food" class="font-mono text-xs font-bold text-white">4</span>
+        </button>
+        <button id="mob-quick-drink-btn" type="button" data-action="mob-quick-drink" class="pixel-panel min-h-[46px] py-1 px-1 flex flex-col items-center justify-center active:bg-[#262a33]">
+          <span class="font-pixel text-[9px] text-[#9ca3af]">💧 H2O</span>
+          <span id="mob-inv-water" class="font-mono text-xs font-bold text-white">2</span>
+        </button>
+        <button id="mob-quick-heal-btn" type="button" data-action="mob-quick-heal" class="pixel-panel min-h-[46px] py-1 px-1 flex flex-col items-center justify-center active:bg-[#262a33]">
+          <span class="font-pixel text-[9px] text-[#9ca3af]">💊 MED</span>
+          <span id="mob-inv-meds" class="font-mono text-xs font-bold text-white">4/5</span>
+        </button>
+        <button id="mob-quick-reload-btn" type="button" data-action="mob-quick-reload" class="pixel-panel min-h-[46px] py-1 px-1 flex flex-col items-center justify-center active:bg-[#262a33]">
+          <span class="font-pixel text-[9px] text-[#9ca3af]">🔫 AMMO</span>
+          <span id="mob-inv-ammo" class="font-mono text-[10px] font-bold text-white">C1: 12/12</span>
+        </button>
+      </div>
+
+      <!-- MAIN 2-COLUMN WORKSPACE: SUPPORTING SIDEBAR (LEFT) + CENTER MAIN STAGE (RIGHT) -->
+      <div id="workspace-grid" class="grid grid-cols-1 lg:grid-cols-12 gap-3 sm:gap-3.5 items-start">
+
+        <!-- LEFT SIDE MENU: SUPPORTING VITALS, QUICK SUPPLIES & PERKS -->
+        <aside id="hud-column" class="lg:col-span-4 pixel-panel p-2.5 sm:p-3.5 space-y-2.5">
+          <div class="hidden lg:flex items-center justify-between font-pixel text-[10px] text-[#9ca3af] uppercase">
+            <span>📡 SUPPORTING TELEMETRY &amp; VITALS</span>
+            <span class="text-[#cbd2d9]">QUICK CONSUMABLES</span>
+          </div>
+
+          <!-- 6 QUICK SUPPLY SLOTS -->
+          <div class="grid grid-cols-3 gap-1.5 text-center">
+            <button id="quick-res-food" type="button" title="Eat Ration (+35% Satiety, +28 SAT, -12% Fatigue) [F]" class="pixel-subpanel resource-tile-btn min-h-[48px] py-1.5 px-1 cursor-pointer">
+              <div class="font-pixel text-[10px] text-[#9ca3af]">🥫 FOOD</div>
+              <div id="inv-food" class="font-mono text-xs font-bold text-white mt-0.5">4</div>
+            </button>
+            <button id="quick-res-water" type="button" title="Drink Clean Water (+35% Hydration, +14 SAT, -10% Fatigue) [U]" class="pixel-subpanel resource-tile-btn min-h-[48px] py-1.5 px-1 cursor-pointer">
+              <div class="font-pixel text-[10px] text-[#9ca3af]">💧 H2O</div>
+              <div id="inv-water" class="font-mono text-xs font-bold text-white mt-0.5">2</div>
+            </button>
+            <button id="quick-res-meds" type="button" title="Use Medkit (+30 HP, -15% INF) [H]" class="pixel-subpanel resource-tile-btn min-h-[48px] py-1.5 px-1 cursor-pointer relative">
+              <div class="font-pixel text-[10px] text-[#9ca3af]">💊 MEDS <span id="quick-res-vaccine-pill" class="hidden text-[#4ade80]">💉</span></div>
+              <div id="inv-meds" class="font-mono text-xs font-bold text-white mt-0.5">4/5</div>
+            </button>
+            <button id="quick-res-mags" type="button" title="Swap/Refill Active Weapon Magazine, Clip, Shells, Cells or Quiver" class="pixel-subpanel resource-tile-btn min-h-[48px] py-1.5 px-1 flex flex-col justify-center cursor-pointer">
+              <div class="font-pixel text-[10px] text-[#9ca3af]">🔫 AMMO</div>
+              <div id="inv-ammo" class="font-mono text-[10px] sm:text-[11px] font-bold text-white mt-0.5">C1: 12/12</div>
+            </button>
+            <div title="Scrap — Craft bandages, fortify, or upgrade basecamp" class="pixel-subpanel bg-[#121316] min-h-[48px] py-1.5 px-1 flex flex-col justify-center">
+              <div class="font-pixel text-[10px] text-[#9ca3af]">🔩 SCRP</div>
+              <div id="inv-scrap" class="font-mono text-xs font-bold text-white mt-0.5">3</div>
+            </div>
+            <div title="Frag Grenades / Pipe Bombs — 3% loot drop in tactical/industrial sectors" class="pixel-subpanel bg-[#121316] min-h-[48px] py-1.5 px-1 flex flex-col justify-center">
+              <div class="font-pixel text-[10px] text-[#9ca3af]">💣 GRND</div>
+              <div id="inv-grenades" class="font-mono text-xs font-bold text-white mt-0.5">0</div>
+            </div>
+          </div>
+
+          <!-- CRITICAL EMERGENCY BAR -->
+          <div id="hud-quick-emergency-bar" class="hidden p-2.5 bg-[#262a33] border border-[#e4e7ec] flex flex-wrap items-center justify-between gap-2">
+            <span id="hud-emergency-text" class="font-pixel text-[11px] text-white">⚠️ CRITICAL VITALS</span>
+            <div class="flex flex-wrap gap-1.5">
+              <button id="btn-quick-bandage" type="button" class="hidden pixel-btn px-2.5 py-1.5 min-h-[42px] font-pixel text-[11px]">🩹 BANDAGE (-1 Scrp)</button>
+              <button id="btn-quick-eat" type="button" class="hidden pixel-btn px-2.5 py-1.5 min-h-[42px] font-pixel text-[11px]">🥫 EAT <span class="kbd-badge hidden sm:inline-flex">F</span></button>
+              <button id="btn-quick-drink" type="button" class="hidden pixel-btn px-2.5 py-1.5 min-h-[42px] font-pixel text-[11px]">💧 DRINK <span class="kbd-badge hidden sm:inline-flex">U</span></button>
+              <button id="btn-quick-heal" type="button" class="hidden pixel-btn px-2.5 py-1.5 min-h-[42px] font-pixel text-[11px]">💊 HEAL <span class="kbd-badge hidden sm:inline-flex">H</span></button>
+              <button id="btn-quick-vaccine" type="button" class="hidden pixel-btn px-2.5 py-1.5 min-h-[42px] font-pixel text-[11px]">💉 VACCINE (0)</button>
+            </div>
+          </div>
+
+          <!-- SUPPORTING VITALS, THERMAL CONDITION & PERKS -->
+          <div id="hud-panel-vitals" class="space-y-2">
+            <div class="flex items-center justify-between px-1 font-pixel text-[10px] text-[#9ca3af] uppercase">
+              <span>TIER 1 // CORE SURVIVAL &amp; ACTION POOL</span>
+              <span id="net-vital-modifiers-text" class="font-mono text-[9px] text-[#4ade80]">+0% ACC • +0 MELEE • +0 D20</span>
+            </div>
+            <div class="grid grid-cols-2 gap-1.5">
+              <div class="pixel-subpanel p-2">
+                <div class="font-pixel text-[11px] text-[#cbd2d9] uppercase">HEALTH</div>
+                <div id="val-health" class="vital-health-text font-mono text-2xl font-bold leading-tight mt-0.5">100</div>
+              </div>
+              <div class="pixel-subpanel p-2">
+                <div class="font-pixel text-[11px] text-[#cbd2d9] uppercase">STAMINA</div>
+                <div id="val-stamina" class="vital-stamina-text font-mono text-2xl font-bold leading-tight mt-0.5">85</div>
+              </div>
+              <div class="pixel-subpanel p-2">
+                <div class="font-pixel text-[11px] text-[#cbd2d9] uppercase">SATIETY</div>
+                <div id="val-hunger" class="vital-hunger-text font-mono text-2xl font-bold leading-tight mt-0.5">85%</div>
+                <div id="hunger-effect-label" class="font-mono text-[9px] text-[#9ca3af] mt-0.5 truncate">WELL-FED (+4 MELEE, +5% ACC)</div>
+              </div>
+              <div class="pixel-subpanel p-2">
+                <div class="font-pixel text-[11px] text-[#cbd2d9] uppercase">HYDRATION</div>
+                <div id="val-hydration" class="vital-hydration-text font-mono text-2xl font-bold leading-tight mt-0.5">85%</div>
+                <div id="hydration-effect-label" class="font-mono text-[9px] text-[#9ca3af] mt-0.5 truncate">WELL-HYDRATED (+8% ACC, +2 MELEE)</div>
+              </div>
+              <div class="pixel-subpanel p-2">
+                <div class="font-pixel text-[11px] text-[#cbd2d9] uppercase">MORALE</div>
+                <div id="val-morale" class="vital-morale-text font-mono text-2xl font-bold leading-tight mt-0.5">85</div>
+              </div>
+              <div class="pixel-subpanel p-2">
+                <div class="font-pixel text-[11px] text-[#cbd2d9] uppercase">INFECTION</div>
+                <div id="val-infection" class="vital-infection-text font-mono text-2xl font-bold leading-tight mt-0.5">0%</div>
+              </div>
+            </div>
+
+            <!-- PROGRESSIVE PATHOGEN ILLNESS DIAGNOSTIC CARD (VISIBLE AT 20%+ INFECTION) -->
+            <div id="illness-status-banner" class="hidden pixel-subpanel p-2.5 bg-[#221618] border border-[#ef4444]">
+              <div class="flex items-center justify-between gap-2 font-pixel text-[10px]">
+                <span id="illness-status-title" class="text-[#fca5a5] font-bold">🤒 PATHOGEN FEVER</span>
+                <span id="illness-status-stage" class="px-1.5 py-0.5 bg-[#121316] border border-[#ef4444]/60 font-mono text-[9px] text-[#f87171]">STAGE 1</span>
+              </div>
+              <div id="illness-status-desc" class="font-mono text-[10px] text-[#e4e7ec] mt-1 leading-snug">-6% Acc, -2 Melee DMG, -1 D20</div>
+            </div>
+
+            <div class="flex items-center justify-between px-1 font-pixel text-[10px] text-[#9ca3af] uppercase">
+              <span>TIER 2 // BIO-THREAT, STRAIN &amp; WEATHER</span>
+            </div>
+
+            <!-- AMBIENT TEMPERATURE & THERMAL CONDITION -->
+            <div class="pixel-subpanel p-2">
+              <div id="temp-condition-title" class="font-pixel text-[11px] text-[#cbd2d9] uppercase">[CLR] AMBIENT TEMPERATURE</div>
+              <div id="val-temperature" class="font-mono text-xl font-bold text-white leading-tight mt-0.5">21°C (70°F)</div>
+              <div id="temp-effect-label" class="font-mono text-[9px] text-[#9ca3af] mt-0.5 truncate">TEMPERATE CLEAR (+4 SAT, +3 MOR OVERNIGHT)</div>
+            </div>
+
+            <!-- ACUTE SITUATION PRESSURE & PLAYER FATIGUE METERS -->
+            <div class="grid grid-cols-2 gap-1.5">
+              <div class="pixel-subpanel p-2">
+                <div class="font-pixel text-[11px] text-[#cbd2d9] uppercase">PRESSURE</div>
+                <div id="val-pressure" class="vital-pressure-text font-mono text-2xl font-bold leading-tight mt-0.5">0%</div>
+                <div id="pressure-effect-label" class="font-mono text-[9px] text-[#9ca3af] mt-0.5 truncate">STEADY NERVES (0% PENALTY)</div>
+              </div>
+              <div class="pixel-subpanel p-2">
+                <div class="font-pixel text-[11px] text-[#cbd2d9] uppercase">FATIGUE</div>
+                <div id="val-fatigue" class="vital-fatigue-text font-mono text-2xl font-bold leading-tight mt-0.5">0%</div>
+                <div id="fatigue-effect-label" class="font-mono text-[9px] text-[#9ca3af] mt-0.5 truncate">WELL-RESTED (0% PENALTY)</div>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between px-1 font-pixel text-[10px] text-[#9ca3af] uppercase">
+              <span>TIER 3 // NARRATIVE &amp; ALIGNMENT</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-1.5">
+              <div class="pixel-subpanel p-2">
+                <div class="font-pixel text-[11px] text-[#cbd2d9] uppercase">MORALITY</div>
+                <div id="val-morality" class="vital-morality-text font-mono text-2xl font-bold leading-tight mt-0.5">0</div>
+                <div id="morality-alignment-label" class="font-mono text-[9px] text-[#9ca3af] mt-0.5 truncate">NEUTRAL SURVIVOR</div>
+              </div>
+              <div class="pixel-subpanel p-2">
+                <div class="font-pixel text-[11px] text-[#cbd2d9] uppercase">TRAUMA</div>
+                <div id="val-trauma" class="vital-trauma-text font-mono text-2xl font-bold leading-tight mt-0.5">0%</div>
+                <div class="font-mono text-[9px] text-[#9ca3af] mt-0.5 truncate">PSYCHOLOGICAL STRAIN</div>
+              </div>
+            </div>
+
+            <div class="pixel-subpanel p-2.5 space-y-1.5">
+              <div class="flex items-center justify-between font-pixel text-[11px] text-[#9ca3af] uppercase">
+                <span>ACTIVE STATUS &amp; DIRECTIVES</span>
+                <span id="inv-defense-badge" class="text-white font-mono">🛡️ DEF <span id="inv-defense">20</span></span>
+              </div>
+              <div id="active-traits-list" class="flex flex-wrap gap-1.5"></div>
+            </div>
+
+            <div class="pixel-subpanel p-2.5 space-y-1.5">
+              <div class="flex items-center justify-between font-pixel text-[11px] text-[#9ca3af]">
+                <span>COMBAT &amp; SURVIVAL PERKS</span>
+                <span id="perks-count-badge" class="text-white">0/4 SLOTS</span>
+              </div>
+              <div id="active-perks-list" class="space-y-1">
+                <div class="font-mono text-xs text-[#9ca3af]">Reach milestones (50+ DEF, 4+ Sectors, Day 15+) to unlock perks.</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- CENTER MAIN INTERACTIVE STAGE: OPS, MAP, GEAR, BASE, RADIO & UNIT -->
+        <section id="scene-column" class="lg:col-span-8 scroll-mt-28 pixel-panel overflow-hidden">
+          <!-- UNIFIED CENTER STAGE WORKSPACE SWITCHER (DESKTOP ONLY; MOBILE USES BOTTOM DOCK) -->
+          <div id="center-stage-tablist" role="tablist" aria-label="Main Interactive Workspace" class="hidden lg:grid bg-[#121316] border-b border-[#2e323b] px-2 sm:px-3 py-1.5 grid-cols-6 gap-1 sm:gap-1.5 shrink-0">
+            <button id="center-tab-btn-ops" type="button" role="tab" data-center-view="ops" title="Field Operations & Encounters [Hotkey: O]"
+              class="center-stage-tab center-tab-active min-h-[40px] px-1 py-1 font-pixel text-[10px] sm:text-xs flex items-center justify-center gap-1">
+              <span>⚔️</span>
+              <span>OPS</span>
+              <span class="kbd-badge hidden xl:inline-flex">O</span>
+            </button>
+            <button id="center-tab-btn-map" type="button" role="tab" data-center-view="map" title="Sector 9 Tactical Grid Map [Hotkey: M]"
+              class="center-stage-tab min-h-[40px] px-1 py-1 font-pixel text-[10px] sm:text-xs flex items-center justify-center gap-1">
+              <span>🗺️</span>
+              <span>MAP</span>
+              <span class="kbd-badge hidden xl:inline-flex">M</span>
+            </button>
+            <button id="center-tab-btn-gear" type="button" role="tab" data-center-view="gear" title="Loadout, Ammo Pouch & Field Maintenance [Hotkey: G]"
+              class="center-stage-tab min-h-[40px] px-1 py-1 font-pixel text-[10px] sm:text-xs flex items-center justify-center gap-1">
+              <span>🎒</span>
+              <span>GEAR</span>
+              <span class="kbd-badge hidden xl:inline-flex">G</span>
+            </button>
+            <button id="center-tab-btn-basecamp" type="button" role="tab" data-center-view="basecamp" title="Basecamp Upgrades & Secured Storage [Hotkey: K]"
+              class="center-stage-tab min-h-[40px] px-1 py-1 font-pixel text-[10px] sm:text-xs flex items-center justify-center gap-1">
+              <span>🏗️</span>
+              <span>BASE</span>
+              <span class="kbd-badge hidden xl:inline-flex">K</span>
+            </button>
+            <div class="relative flex">
+              <!-- FLOATING EASTER EGG DISTRESS SPEECH BUBBLE OVER RADIO TAB (COMIC-BOOK THEME) -->
+              <div id="radio-tab-distress-bubble" role="status" aria-live="polite"
+                class="hidden radio-tab-speech-bubble fixed lg:absolute bottom-20 lg:bottom-full left-1/2 -translate-x-1/2 mb-1 lg:mb-2.5 z-50 w-72 p-2.5 bg-[#241a0e] border border-[#f59e0b] shadow-xl">
+                <div class="flex items-center justify-between gap-1.5 mb-1">
+                  <span id="radio-tab-bubble-sender" class="font-pixel text-[9px] font-bold text-[#fbbf24] uppercase truncate">
+                    ⚡ 151.25 MHz DISTRESS
+                  </span>
+                  <div class="flex items-center gap-1 shrink-0">
+                    <button type="button" data-action="radio-open-distress" class="pixel-btn min-h-[30px] px-2 py-0.5 font-pixel text-[8px] text-[#fbbf24] border-[#f59e0b]/70">
+                      📻 TUNE
+                    </button>
+                    <button type="button" data-action="radio-dismiss-tab-bubble" class="pixel-btn min-h-[30px] px-1.5 py-0.5 font-pixel text-[8px]">
+                      ✕
+                    </button>
+                  </div>
+                </div>
+                <p id="radio-tab-bubble-text" class="font-sans text-[11px] font-semibold text-[#fef3c7] italic leading-snug">
+                  "Rule #2: Double Tap. Always make sure they stay down."
+                </p>
+              </div>
+              <button id="center-tab-btn-radio" type="button" role="tab" data-center-view="radio" title="Sector 9 Tactical Communication Radio [Hotkey: T]"
+                class="w-full center-stage-tab min-h-[40px] px-1 py-1 font-pixel text-[10px] sm:text-xs flex items-center justify-center gap-1">
+                <span>📻</span>
+                <span>RADIO</span>
+                <span id="radio-nav-badge" class="font-mono text-[9px] text-[#9ca3af]">0</span>
+              </button>
+            </div>
+            <button id="center-tab-btn-contacts" type="button" role="tab" data-center-view="contacts" title="Overseer, Quest Board & Survivor Unit [Hotkey: A]"
+              class="center-stage-tab min-h-[40px] px-1 py-1 font-pixel text-[10px] sm:text-xs flex items-center justify-center gap-1">
+              <span>👥</span>
+              <span>UNIT</span>
+              <span id="hud-contacts-badge" class="text-[#cbd2d9]">(0)</span>
+            </button>
+          </div>
+
+          <!-- CLEAN CONTEXTUAL HEADER BAR -->
+          <div class="bg-[#1f2229] border-b border-[#2e323b] px-2.5 sm:px-3.5 py-2 flex items-center justify-between gap-2 shrink-0">
+            <span id="event-category" class="px-2 py-0.5 bg-[#121316] border border-[#383d47] text-white font-pixel text-[11px] uppercase tracking-wider truncate">
+              ERA I // SURVIVAL &amp; FOOTHOLD • DAY 1
+            </span>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <span id="mobile-swipe-hint" class="lg:hidden px-1.5 py-0.5 bg-[#121316] border border-[#2e323b] font-mono text-[9px] text-[#9ca3af]">⇄ SWIPE</span>
+              <button id="btn-back-to-ops" type="button"
+                class="hidden pixel-btn-primary min-h-[38px] px-3 py-1 font-pixel text-[11px] uppercase shrink-0">
+                ← BACK TO OPS
+              </button>
+            </div>
+          </div>
+
+          <div id="scene-scroll-body" class="p-3 sm:p-4 lg:p-4">
+
+            <!-- ==================== CENTER VIEW A: FIELD OPERATIONS & ENCOUNTERS ==================== -->
+            <div id="center-view-ops">
+              <div id="event-scene-container" class="hidden mb-3 relative w-full h-28 sm:h-36 bg-[#121316] border border-[#2e323b] overflow-hidden">
+                <img id="event-scene-image" src="" alt="Sector 9 Encounter Scene" class="w-full h-full object-cover opacity-80 contrast-110 transition-all duration-300" />
+                <div id="event-scene-weather-fx" class="absolute inset-0 pointer-events-none"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-[#121316] via-transparent to-transparent pointer-events-none"></div>
+                <span id="event-scene-zone-caption" class="absolute bottom-1.5 left-2.5 px-2 py-0.5 bg-[#121316]/90 border border-[#383d47] font-mono text-[10px] text-[#e4e7ec] uppercase">SECTOR 9 RECON</span>
+              </div>
+
+              <!-- AIR SUPPLY DROP BEACON BANNER (TWO-STAGE APPROACH & LOOTING GAUGE BAR) -->
+              <div id="supply-drop-banner" class="hidden mb-3.5 p-3 bg-[#1f2229] border border-[#6b7280] flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+                <div class="flex-1 min-w-0 space-y-1.5">
+                  <div class="flex items-center justify-between gap-2 flex-wrap">
+                    <span class="font-pixel text-[11px] font-bold text-white uppercase">🪂 AIR SUPPLY DROP: <span id="supply-drop-zone-name">OVERPASS 9</span></span>
+                    <span id="supply-drop-timer-pill" class="px-2 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-[10px] text-[#fbbf24]">HOSTILES INBOUND: 45S</span>
+                  </div>
+                  <div class="space-y-1">
+                    <div class="flex items-center justify-between font-mono text-[9px]">
+                      <span id="supply-drop-gauge-label" class="text-[#fbbf24] font-bold">🏃 HOSTILE SURVIVOR APPROACH TIMER</span>
+                      <span id="supply-drop-gauge-pct" class="text-[#fbbf24] font-bold">45S LEFT</span>
+                    </div>
+                    <div class="w-full h-2 bg-[#121316] border border-[#383d47] overflow-hidden">
+                      <div id="supply-drop-gauge-fill" class="stat-bar-fill h-full bg-[#f59e0b]" style="width: 100%;"></div>
+                    </div>
+                  </div>
+                  <div id="supply-drop-sub" class="font-mono text-xs text-[#9ca3af]">Deploy before hostile survivors arrive to secure full crate integrity (1 AP)</div>
+                </div>
+                <button id="btn-supply-drop-action" type="button" class="pixel-btn-primary min-h-[48px] px-3.5 py-2 font-pixel text-[11px] font-bold uppercase shrink-0">
+                  ▶ DEPLOY TO DROP
+                </button>
+              </div>
+
+              <!-- PHASE 0: 4-ERA PROGRESSION-ADAPTIVE OPS COMMAND BRIEFING -->
+              <div id="daily-briefing-panel" class="space-y-3">
+                <div class="pixel-subpanel p-3 sm:p-3.5 space-y-1.5">
+                  <div class="flex flex-wrap items-center justify-between gap-2 font-pixel text-[11px]">
+                    <span class="text-[#9ca3af] uppercase">SECTOR 9 COMMAND BRIEFING</span>
+                    <span id="briefing-ap-badge" class="px-2 py-0.5 bg-[#121316] text-white font-bold">● ● ● ● ● (5/5 AP) • 🌅 DAWN</span>
+                  </div>
+                  <h2 id="briefing-title" class="font-pixel text-base sm:text-lg font-bold text-white">Day 1 — St. Mercy Triage Clinic [🏕️ HOME BASECAMP]</h2>
+                  <p id="briefing-subtitle" class="font-sans text-xs sm:text-sm text-[#cbd2d9] leading-relaxed">
+                    Establish your foothold: forage clean water/rations, explore local homes, and build Basecamp defenses.
+                  </p>
+                  <div id="briefing-night-watch-report" class="hidden bg-[#121316] border border-[#828f78]/70 px-2.5 py-1.5 font-mono text-[10px] text-[#4ade80]"></div>
+                  <div id="briefing-military-directive" class="bg-[#121316] px-2.5 py-1.5 font-mono text-[11px] text-[#cbd2d9] space-y-1"></div>
+                </div>
+
+                <div class="space-y-2.5">
+                  <button id="brief-op-explore" type="button" class="w-full pixel-btn min-h-[58px] p-3 text-left flex items-center justify-between gap-2">
+                    <div>
+                      <div class="font-pixel text-xs sm:text-sm font-bold text-white"><span class="kbd-badge hidden sm:inline-flex mr-1.5">1</span>🧭 EXPLORE UNKNOWN BUILDINGS &amp; RESIDENTIAL HOMES</div>
+                      <div class="font-mono text-[11px] text-[#9ca3af] mt-0.5">Breach abandoned &amp; overrun homes room-by-room, manage noise &amp; face lasting consequences</div>
+                    </div>
+                    <span class="mil-badge-tag shrink-0">1 AP</span>
+                  </button>
+
+                  <button id="brief-op-hunt" type="button" class="w-full pixel-btn min-h-[58px] p-3 text-left flex items-center justify-between gap-2">
+                    <div>
+                      <div class="font-pixel text-xs sm:text-sm font-bold text-white"><span class="kbd-badge hidden sm:inline-flex mr-1.5">2</span>🎯 HUNT &amp; PATROL SECTOR HOSTILES</div>
+                      <div class="font-mono text-[11px] text-[#9ca3af] mt-0.5">Track roaming infected/raiders or engage multi-wave horde packs</div>
+                    </div>
+                    <span class="mil-badge-tag shrink-0">1 AP</span>
+                  </button>
+
+                  <button id="brief-op-essentials" type="button" class="w-full pixel-btn min-h-[58px] p-3 text-left flex items-center justify-between gap-2">
+                    <div>
+                      <div class="font-pixel text-xs sm:text-sm font-bold text-white"><span class="kbd-badge hidden sm:inline-flex mr-1.5">3</span>🥫💧 GATHER SURVIVAL ESSENTIALS</div>
+                      <div class="font-mono text-[11px] text-[#9ca3af] mt-0.5">Forage rations, purify clean water &amp; scavenge medical/salvage supplies</div>
+                    </div>
+                    <span class="mil-badge-tag shrink-0">1 AP</span>
+                  </button>
+
+                  <button id="brief-op-reinforce" type="button" class="w-full pixel-btn min-h-[58px] p-3 text-left flex items-center justify-between gap-2">
+                    <div>
+                      <div class="font-pixel text-xs sm:text-sm font-bold text-white"><span class="kbd-badge hidden sm:inline-flex mr-1.5">4</span>🛡️ REINFORCE BASE CAMP PERIMETER</div>
+                      <div class="font-mono text-[11px] text-[#9ca3af] mt-0.5">Harden barricades (+12 to +20+ DEF, +25 Walls) &amp; suppress Threat (-8%)</div>
+                    </div>
+                    <span class="mil-badge-tag shrink-0">1 AP</span>
+                  </button>
+
+                  <button id="brief-op-quest" type="button" class="w-full pixel-btn min-h-[58px] p-3 text-left flex items-center justify-between gap-2">
+                    <div>
+                      <div class="font-pixel text-xs sm:text-sm font-bold text-white"><span class="kbd-badge hidden sm:inline-flex mr-1.5">5</span>📋 PURSUE CONTRACT / FIELD SCENARIO</div>
+                      <div id="briefing-quest-sub" class="font-mono text-[11px] text-[#9ca3af] mt-0.5">Engage Sector 9 moral dilemmas, recon signals &amp; recurring survivor arcs</div>
+                    </div>
+                    <span class="mil-badge-tag shrink-0">1 AP</span>
+                  </button>
+                </div>
+
+                <button id="btn-briefing-end-day" type="button" class="w-full min-h-[52px] pixel-btn-primary py-3 px-4 font-pixel text-xs font-bold uppercase tracking-wider">
+                  🌙 END DAY 1 &amp; ENTER NIGHT WATCH → DAY 2
+                </button>
+              </div>
+
+              <!-- PHASE 1: NARRATIVE & RECURRING EVENT VIEWPORT -->
+              <div id="event-main-viewport" class="hidden">
+                <h2 id="event-title" class="font-pixel text-base sm:text-lg font-bold text-white leading-snug mb-2">Sector 9 Encounter</h2>
+                <p id="event-desc" class="font-sans text-sm sm:text-base text-[#cbd2d9] leading-relaxed whitespace-pre-line mb-4">
+                  Loading scenario...
+                </p>
+                <div id="event-choices" class="space-y-2.5"></div>
+              </div>
+
+              <!-- PHASE 1B: FOG-OF-WAR MULTI-ROOM & RESIDENTIAL EXPLORATION PANEL -->
+              <div id="roaming-panel" class="hidden space-y-3">
+                <div class="pixel-subpanel p-3.5">
+                  <div class="flex flex-wrap items-center justify-between gap-1.5 font-pixel text-[11px] mb-1.5">
+                    <span id="roam-zone-type" class="text-white font-bold">FOG-OF-WAR RECON // UNKNOWN INTERIOR</span>
+                    <span id="roam-moves-left" class="px-2 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-[10px] text-[#9ca3af]">SELECT STRUCTURE</span>
+                  </div>
+                  <h3 id="roam-location-title" class="font-pixel text-sm sm:text-base font-bold text-white">Location</h3>
+                  <p id="roam-log-text" class="font-sans text-xs sm:text-sm text-[#cbd2d9] mt-1.5 leading-relaxed whitespace-pre-line">Listen for sensory clues and choose an unknown structure or residential home to breach:</p>
+                </div>
+                <div id="roam-actions" class="space-y-2.5"></div>
+              </div>
+
+              <!-- PHASE 1D: MULTI-FLOOR DUNGEON RAID PANEL -->
+              <div id="dungeon-panel" class="hidden space-y-3">
+                <div class="pixel-subpanel p-3.5">
+                  <div class="flex items-center justify-between font-pixel text-[11px] mb-1.5">
+                    <span id="dungeon-floor-badge" class="text-white font-bold">🏰 SUBLEVEL 1 / 3</span>
+                    <span id="dungeon-hazard-badge" class="text-[#9ca3af]">🔑 KEYS: 0 • MODERATE</span>
+                  </div>
+                  <h3 id="dungeon-title" class="font-pixel text-sm sm:text-base font-bold text-white">Sector 9 Sublevel Raid</h3>
+                  <p id="dungeon-log-text" class="font-mono text-xs text-[#cbd2d9] mt-1.5 leading-relaxed">Select a wing to breach, descend deeper, or extract with your haul.</p>
+                </div>
+                <div id="dungeon-wings-list" class="space-y-2"></div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+                  <button id="btn-dungeon-descend" type="button" class="pixel-btn min-h-[48px] p-2.5 font-pixel text-[11px] uppercase">
+                    ⬇️ DESCEND TO NEXT SUBLEVEL
+                  </button>
+                  <button id="btn-dungeon-extract" type="button" class="pixel-btn-primary min-h-[48px] p-2.5 font-pixel text-[11px] font-bold uppercase">
+                    🚪 EXTRACT FROM RAID
+                  </button>
+                </div>
+              </div>
+
+              <!-- PHASE 1C: CLANDESTINE ARMS BROKER -->
+              <div id="merchant-panel" class="hidden space-y-3">
+                <div class="pixel-subpanel p-3.5">
+                  <div class="flex items-center justify-between font-pixel text-[11px] mb-1.5">
+                    <span class="text-white">🕵️ CLANDESTINE ARMS BROKER</span>
+                    <span id="merchant-wallet-badge" class="text-[#9ca3af]">AMMO: 12 • SCRP: 3</span>
+                  </div>
+                  <h3 id="merchant-title" class="font-pixel text-sm sm:text-base font-bold text-white">Silas "The Broker" — Black-Market Armory</h3>
+                  <p id="merchant-desc" class="font-sans text-sm text-[#cbd2d9] mt-1.5 leading-relaxed">
+                    "Keep your voice down and your holsters buttoned. Hand over any scrap and I’ll outfit you for the long haul."
+                  </p>
+                </div>
+                <div id="merchant-offers-list" class="space-y-2"></div>
+                <button id="btn-leave-merchant" type="button" class="w-full min-h-[50px] pixel-btn-primary p-3 font-pixel text-xs font-bold uppercase">
+                  ✔ CONCLUDE BARTER &amp; CONTINUE <span class="kbd-badge hidden sm:inline-flex ml-1.5">ESC</span>
+                </button>
+              </div>
+
+              <!-- PHASE 2: REAL-TIME ACTIVE-TIME BATTLE (ATB) & TELEGRAPH COMBAT PANEL -->
+              <div id="combat-panel" class="hidden space-y-1.5 sm:space-y-2.5">
+                <div id="combat-enemy-card" class="pixel-subpanel p-2 sm:p-3.5 enemy-card-infected">
+                  <!-- TOP ROW: PORTRAIT + ENEMY NAME + HP BAR -->
+                  <div class="flex items-center sm:items-start gap-2.5 sm:gap-3">
+                    <div id="combat-enemy-portrait-frame" class="hidden w-14 h-14 sm:w-28 sm:h-28 shrink-0 bg-[#121316] border border-[#383d47] overflow-hidden relative">
+                      <img id="combat-enemy-portrait-img" src="" alt="Hostile Target Visual" class="w-full h-full object-cover object-top block" />
+                    </div>
+                    <div class="flex-1 min-w-0">
+                      <div class="flex items-center justify-between font-pixel text-[10px] sm:text-[11px] mb-0.5 sm:mb-1 gap-1 flex-wrap">
+                        <span id="combat-enemy-tier" class="enemy-text-infected font-bold truncate">HOSTILE • R1</span>
+                        <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+                          <span id="combat-range-badge" class="px-1 sm:px-1.5 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-[9px] sm:text-[10px] text-[#cbd2d9]">📏 CLOSE</span>
+                          <span id="combat-wave-badge" class="hidden px-1 sm:px-1.5 py-0.5 bg-[#121316] border border-[#ef4444] font-mono text-[9px] sm:text-[10px] font-bold text-[#fca5a5]">W1/4</span>
+                          <span id="combat-enemy-hp" class="enemy-text-infected font-bold">44/44 HP</span>
+                        </div>
+                      </div>
+                      <h3 id="combat-enemy-name" class="font-pixel text-xs sm:text-base font-bold enemy-text-infected mb-1 sm:mb-1.5 truncate">Rotting Lurker Pack</h3>
+                      <div class="w-full h-2 bg-[#121316] border border-[#2e323b] overflow-hidden">
+                        <div id="combat-enemy-hp-bar" class="stat-bar-fill h-full enemy-hp-infected" style="width: 100%;"></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- FULL-WIDTH TELEGRAPH, ATB GAUGES & COMPACT BATTLE LOG -->
+                  <div class="mt-1.5 sm:mt-2 space-y-1.5">
+                    <!-- ENEMY TELEGRAPH / INTENT BANNER -->
+                    <div id="combat-telegraph-banner" class="px-2 py-1 sm:px-2.5 sm:py-1.5 bg-[#121316] border border-[#f59e0b]/80 flex items-center justify-between gap-1.5">
+                      <span id="combat-telegraph-title" class="font-pixel text-[9px] sm:text-[10px] font-bold text-[#fbbf24] uppercase truncate">⚠️ NEXT: 🦷 LUNGE &amp; BITE</span>
+                      <span id="combat-telegraph-hint" class="font-mono text-[9px] sm:text-[10px] text-[#cbd2d9] truncate">Guard, Stun, or Evade!</span>
+                    </div>
+
+                    <!-- REAL-TIME ENEMY ATTACK & PLAYER COOLDOWN GAUGES (SIDE-BY-SIDE EVEN ON PHONES) -->
+                    <div id="combat-realtime-bars" class="grid grid-cols-2 gap-1.5 sm:gap-2 bg-[#121316] border border-[#2e323b] p-1.5 sm:p-2">
+                      <div>
+                        <div class="flex items-center justify-between font-mono text-[9px] mb-0.5 sm:mb-1">
+                          <span id="cmb-rt-enemy-label" class="text-[#fca5a5] font-bold truncate">⏱️ STRIKE</span>
+                          <span id="cmb-rt-enemy-sec" class="text-[#f87171] font-bold shrink-0">3.8S</span>
+                        </div>
+                        <div class="w-full h-1.5 bg-[#181a1f] border border-[#383d47] overflow-hidden">
+                          <div id="cmb-rt-enemy-bar" class="h-full bg-[#ef4444] transition-none" style="width: 0%;"></div>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="flex items-center justify-between font-mono text-[9px] mb-0.5 sm:mb-1">
+                          <span id="cmb-rt-player-label" class="text-[#4ade80] font-bold truncate">⚡ READY</span>
+                          <span id="cmb-rt-player-sec" class="text-[#4ade80] font-bold shrink-0">READY</span>
+                        </div>
+                        <div class="w-full h-1.5 bg-[#181a1f] border border-[#383d47] overflow-hidden">
+                          <div id="cmb-rt-player-bar" class="h-full bg-[#22c55e] transition-none" style="width: 100%;"></div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- SPLIT COMBAT FEED: PLAYER ACTION VS HOSTILE RETALIATION -->
+                    <div id="combat-feed-box" class="space-y-0.5 font-mono text-[11px] sm:text-xs leading-snug max-h-[54px] sm:max-h-none overflow-y-auto">
+                      <p id="combat-player-log" class="text-[#e4e7ec]">Hostile contact!</p>
+                      <p id="combat-enemy-log" class="hidden text-[#fca5a5]"></p>
+                    </div>
+
+                    <!-- VISUAL BRASS AMMO PIPS & CARRIER SELECTOR -->
+                    <div id="combat-magazine-selector" class="pt-1 border-t border-[#2e323b]/80"></div>
+                  </div>
+                </div>
+
+                <!-- IN-COMBAT VITALS & 1-TAP EMERGENCY MEDS TRAY -->
+                <div id="combat-vitals-strip" class="pixel-subpanel px-2 py-1.5 sm:px-2.5 sm:py-2 flex items-center justify-between gap-1.5 bg-[#121316]">
+                  <div class="flex items-center gap-1.5 sm:gap-2 font-mono text-[10px] sm:text-[11px] min-w-0 flex-wrap">
+                    <span id="cmb-vital-hp" class="font-bold text-[#4ade80]">❤️ 100 HP</span>
+                    <span id="cmb-vital-sat" class="text-[#7dd3fc]">⚡ 85 SAT</span>
+                    <span id="cmb-vital-prs" class="text-[#facc15]">🧠 0% PRS</span>
+                    <span id="cmb-vital-status" class="hidden px-1 py-0.5 bg-[#221618] border border-[#ef4444] text-[9px] font-bold text-[#fca5a5]">BLD</span>
+                  </div>
+                  <button id="cmb-quick-meds" type="button" title="Use Medkit, Bandage, or Vaccine in combat [Hotkey: Z]"
+                    class="pixel-btn min-h-[36px] sm:min-h-[40px] px-2.5 sm:px-3 py-1 font-pixel text-[10px] shrink-0">
+                    💊 MEDKIT (3)
+                  </button>
+                </div>
+
+                <!-- BOTTOM THUMB-ZONE ACTION DECK (STANCES + 2-COLUMN TACTICAL GRID; HIDDEN ON MOBILE WHEN BOTTOM DOCK IS ACTIVE) -->
+                <div id="combat-thumb-deck" class="hidden lg:block space-y-2.5">
+                  <!-- 3-WAY TACTICAL COMBAT STANCE SELECTOR -->
+                  <div class="grid grid-cols-3 gap-1.5" role="group" aria-label="Tactical Combat Stance">
+                    <button id="cmb-stance-snap" type="button" title="Balanced Speed & Accuracy [Cycle: Q]"
+                      class="pixel-btn combat-stance-active min-h-[52px] p-1.5 text-center">
+                      <div class="font-pixel text-[10px] font-bold">⚡ SNAP</div>
+                      <div class="font-mono text-[9px] text-[#cbd2d9]">0 SAT</div>
+                    </button>
+                    <button id="cmb-stance-focus" type="button" title="+16% Hit & +3 Crit D20, but +20% Incoming DMG [Cycle: Q]"
+                      class="pixel-btn min-h-[52px] p-1.5 text-center">
+                      <div class="font-pixel text-[10px] font-bold">🎯 AIM</div>
+                      <div class="font-mono text-[9px] text-[#fbbf24]">+16% • -4 SAT</div>
+                    </button>
+                    <button id="cmb-stance-guard" type="button" title="-50% Incoming DMG, Blocks Bite & Ripostes Lunges [Cycle: Q]"
+                      class="pixel-btn min-h-[52px] p-1.5 text-center">
+                      <div class="font-pixel text-[10px] font-bold">🛡️ GUARD</div>
+                      <div class="font-mono text-[9px] text-[#4ade80]">-50% • -3 SAT</div>
+                    </button>
+                  </div>
+
+                  <!-- 4 PRIMARY TACTICAL ACTIONS (2-COLUMN THUMB GRID) -->
+                  <div class="grid grid-cols-2 gap-2.5">
+                    <button id="cmb-fire" type="button" class="pixel-btn min-h-[64px] p-3 text-left flex flex-col justify-between">
+                      <div class="font-pixel text-[11px] font-bold text-white leading-tight"><span class="kbd-badge inline-flex mr-1.5">1</span>FIRE WEAPON</div>
+                      <div id="cmb-fire-desc" class="font-mono text-[11px] text-[#9ca3af] mt-0.5 leading-tight truncate">1 Ammo • +6% Threat</div>
+                    </button>
+                    <button id="cmb-melee" type="button" class="pixel-btn min-h-[64px] p-3 text-left flex flex-col justify-between">
+                      <div class="font-pixel text-[11px] font-bold text-white leading-tight"><span class="kbd-badge inline-flex mr-1.5">2</span>MELEE STRIKE</div>
+                      <div id="cmb-melee-desc" class="font-mono text-[11px] text-[#9ca3af] mt-0.5 leading-tight truncate">-4 SAT • Breaks Guard</div>
+                    </button>
+                    <button id="cmb-decoy" type="button" class="pixel-btn min-h-[64px] p-3 text-left flex flex-col justify-between">
+                      <div class="font-pixel text-[11px] font-bold text-white leading-tight"><span class="kbd-badge inline-flex mr-1.5">3</span>SCRAP DECOY</div>
+                      <div id="cmb-decoy-desc" class="font-mono text-[11px] text-[#9ca3af] mt-0.5 leading-tight truncate">-1 Scrp → Stun</div>
+                    </button>
+                    <button id="cmb-evade" type="button" class="pixel-btn min-h-[64px] p-3 text-left flex flex-col justify-between">
+                      <div class="font-pixel text-[11px] font-bold text-white leading-tight"><span class="kbd-badge inline-flex mr-1.5">4</span>FLEE (D20)</div>
+                      <div id="cmb-evade-desc" class="font-mono text-[11px] text-[#9ca3af] mt-0.5 leading-tight truncate">-6 SAT • Escape</div>
+                    </button>
+                    <button id="cmb-grenade" type="button" class="hidden pixel-btn-primary min-h-[58px] p-3 text-left flex flex-col justify-between">
+                      <div class="font-pixel text-[11px] font-bold text-white leading-tight">💣 GRENADE (<span id="cmb-grenade-count">0</span>)</div>
+                      <div class="font-mono text-[10px] text-[#e4e7ec] mt-0.5 leading-tight truncate">AoE Blast • Wipes Waves</div>
+                    </button>
+                    <button id="cmb-reload" type="button" class="pixel-btn min-h-[58px] p-3 text-left flex flex-col justify-between">
+                      <div class="font-pixel text-[11px] font-bold text-white leading-tight">🔄 RELOAD / SWAP</div>
+                      <div class="font-mono text-[10px] text-[#9ca3af] mt-0.5 leading-tight truncate">Fullest Mag or Reserve</div>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PHASE 2B: REAL-TIME AIR SUPPLY DROP PERIMETER DEFENSE PANEL -->
+              <div id="drop-defense-panel" class="hidden space-y-3">
+                <div class="pixel-subpanel p-3.5 bg-[#1a1812] border border-[#f59e0b]">
+                  <div class="flex flex-wrap items-center justify-between font-pixel text-[11px] mb-1.5 gap-1.5">
+                    <span id="drop-def-rarity-badge" class="text-[#fbbf24] font-bold">🪂 RARE TACTICAL AIRDROP</span>
+                    <div class="flex items-center gap-1.5">
+                      <span id="drop-def-wave-badge" class="px-1.5 py-0.5 bg-[#121316] border border-[#f59e0b] font-mono text-[10px] font-bold text-[#fbbf24]">WAVE 1/3</span>
+                      <span id="drop-def-crate-badge" class="text-white font-bold">CRATE: 100%</span>
+                    </div>
+                  </div>
+                  <h3 id="drop-def-title" class="font-pixel text-base sm:text-lg font-bold text-white mb-1">Hostile Drop-Zone Contact</h3>
+                  <div class="flex items-center justify-between font-pixel text-[10px] mb-1">
+                    <span id="drop-def-faction-label" class="text-[#fca5a5]">ATTACKING WAVE HP</span>
+                    <span id="drop-def-hp-text" class="text-white font-bold">54 / 54 HP</span>
+                  </div>
+                  <div class="w-full h-2 bg-[#121316] overflow-hidden mb-2.5">
+                    <div id="drop-def-hp-bar" class="stat-bar-fill h-full bg-[#f59e0b]" style="width: 100%;"></div>
+                  </div>
+                  <div class="mb-2.5 grid grid-cols-1 sm:grid-cols-2 gap-2 bg-[#121316] border border-[#2e323b] p-2">
+                    <div>
+                      <div class="flex items-center justify-between font-mono text-[9px] mb-1">
+                        <span class="text-[#fbbf24] font-bold">⏱️ BREACH ASSAULT TIMER</span>
+                        <span id="drop-rt-enemy-sec" class="text-[#fbbf24] font-bold">4.2S</span>
+                      </div>
+                      <div class="w-full h-1.5 bg-[#181a1f] border border-[#383d47] overflow-hidden">
+                        <div id="drop-rt-enemy-bar" class="h-full bg-[#f59e0b] transition-none" style="width: 0%;"></div>
+                      </div>
+                    </div>
+                    <div>
+                      <div class="flex items-center justify-between font-mono text-[9px] mb-1">
+                        <span class="text-[#4ade80] font-bold">⚡ SQUAD COOLDOWN</span>
+                        <span id="drop-rt-player-sec" class="text-[#4ade80] font-bold">READY</span>
+                      </div>
+                      <div class="w-full h-1.5 bg-[#181a1f] border border-[#383d47] overflow-hidden">
+                        <div id="drop-rt-player-bar" class="h-full bg-[#22c55e] transition-none" style="width: 100%;"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <p id="drop-def-log-text" class="font-mono text-xs text-white leading-relaxed whitespace-pre-line">Hold the supply drop perimeter until the magnetic locks disengage!</p>
+                </div>
+
+                <div class="hidden lg:grid grid-cols-2 gap-2.5">
+                  <button id="drop-act-volley" type="button" class="pixel-btn-primary min-h-[62px] p-3 text-left flex flex-col justify-between">
+                    <div class="font-pixel text-[11px] font-bold text-white"><span class="kbd-badge inline-flex mr-1.5">1</span>HOLD DROP PERIMETER (VOLLEY)</div>
+                    <div class="font-mono text-[10px] text-[#e4e7ec] mt-0.5 leading-tight">-2 Ammo → Suppress Wave</div>
+                  </button>
+                  <button id="drop-act-flare" type="button" class="pixel-btn min-h-[62px] p-3 text-left flex flex-col justify-between">
+                    <div class="font-pixel text-[11px] font-bold text-white"><span class="kbd-badge inline-flex mr-1.5">2</span>INCENDIARY FLARE TRAP</div>
+                    <div class="font-mono text-[10px] text-[#9ca3af] mt-0.5 leading-tight">-1 Scrap → AoE Scorch</div>
+                  </button>
+                  <button id="drop-act-overwatch" type="button" class="pixel-btn min-h-[62px] p-3 text-left flex flex-col justify-between">
+                    <div class="font-pixel text-[11px] font-bold text-white"><span class="kbd-badge inline-flex mr-1.5">3</span>HIGH-COVER OVERWATCH (D20)</div>
+                    <div class="font-mono text-[10px] text-[#9ca3af] mt-0.5 leading-tight">-5 SAT • Precision Intercept</div>
+                  </button>
+                  <button id="drop-act-bail" type="button" class="pixel-btn min-h-[62px] p-3 text-left border-[#ef4444]/60 flex flex-col justify-between">
+                    <div class="font-pixel text-[11px] font-bold text-[#fca5a5]"><span class="kbd-badge inline-flex mr-1.5">4</span>GRAB SIDE-HATCH &amp; BAIL</div>
+                    <div class="font-mono text-[10px] text-[#9ca3af] mt-0.5 leading-tight">Abort • Small Salvage Only</div>
+                  </button>
+                  <button id="drop-act-grenade" type="button" class="hidden col-span-2 pixel-btn-primary min-h-[54px] p-3 text-left">
+                    <div class="font-pixel text-[11px] font-bold text-white">💣 HURL FRAG GRENADE (<span id="drop-grenade-count">0</span>)</div>
+                    <div class="font-mono text-[10px] text-[#e4e7ec] mt-0.5">Wipes current wave immediately with 0% Crate Damage!</div>
+                  </button>
+                </div>
+              </div>
+
+              <!-- PHASE 2C: REAL-TIME BASECAMP HORDE / HOSTILE RAIDER INVASION PANEL -->
+              <div id="invasion-panel" class="hidden space-y-3">
+                <div class="pixel-subpanel p-3.5 bg-[#221618] border border-[#ef4444]">
+                  <div class="flex items-center justify-between font-pixel text-[11px] mb-1.5 gap-1">
+                    <span id="invasion-enemy-badge" class="text-[#fca5a5] font-bold">HOSTILE INVASION</span>
+                    <div class="flex items-center gap-1.5">
+                      <span id="invasion-wave-badge" class="px-1.5 py-0.5 bg-[#121316] border border-[#ef4444] font-mono text-[10px] font-bold text-[#fca5a5]">WAVE 1/4</span>
+                      <span id="invasion-wall-badge" class="text-white font-bold">WALLS: 100/100</span>
+                    </div>
+                  </div>
+                  <h3 id="invasion-title" class="font-pixel text-base sm:text-lg font-bold text-white mb-1">🚨 BASECAMP UNDER SIEGE!</h3>
+                  <p id="invasion-desc" class="font-sans text-xs sm:text-sm text-[#cbd2d9] leading-relaxed mb-2.5">
+                    Attackers are battering your perimeter! If your walls fail, your basecamp storage will be looted or trampled!
+                  </p>
+                  <div class="flex items-center justify-between font-pixel text-[10px] mb-1">
+                    <span class="text-[#fca5a5]">CURRENT WAVE STRENGTH</span>
+                    <span id="invasion-strength-text" class="text-white font-bold">75 / 75</span>
+                  </div>
+                  <div class="w-full h-2 bg-[#121316] overflow-hidden mb-2.5">
+                    <div id="invasion-strength-bar" class="stat-bar-fill h-full bg-[#ef4444]" style="width: 100%;"></div>
+                  </div>
+                  <div class="mb-2.5 grid grid-cols-1 sm:grid-cols-2 gap-2 bg-[#121316] border border-[#2e323b] p-2">
+                    <div>
+                      <div class="flex items-center justify-between font-mono text-[9px] mb-1">
+                        <span class="text-[#fca5a5] font-bold">⏱️ NEXT GATE BATTERING</span>
+                        <span id="inv-rt-enemy-sec" class="text-[#f87171] font-bold">4.5S</span>
+                      </div>
+                      <div class="w-full h-1.5 bg-[#181a1f] border border-[#383d47] overflow-hidden">
+                        <div id="inv-rt-enemy-bar" class="h-full bg-[#ef4444] transition-none" style="width: 0%;"></div>
+                      </div>
+                    </div>
+                    <div>
+                      <div class="flex items-center justify-between font-mono text-[9px] mb-1">
+                        <span class="text-[#4ade80] font-bold">⚡ DEFENDER COOLDOWN</span>
+                        <span id="inv-rt-player-sec" class="text-[#4ade80] font-bold">READY</span>
+                      </div>
+                      <div class="w-full h-1.5 bg-[#181a1f] border border-[#383d47] overflow-hidden">
+                        <div id="inv-rt-player-bar" class="h-full bg-[#22c55e] transition-none" style="width: 100%;"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <p id="invasion-log-text" class="font-mono text-xs text-white leading-relaxed whitespace-pre-line">Choose your defensive action:</p>
+                </div>
+
+                <div class="hidden lg:grid grid-cols-2 gap-2.5">
+                  <button id="inv-act-volley" type="button" class="pixel-btn-primary min-h-[62px] p-3 text-left flex flex-col justify-between">
+                    <div class="font-pixel text-[11px] font-bold text-white"><span class="kbd-badge inline-flex mr-1.5">1</span>HOLD FIRING SLITS (VOLLEY)</div>
+                    <div class="font-mono text-[10px] text-[#e4e7ec] mt-1 leading-tight">-2 Ammo → Heavy Ranged Suppression</div>
+                  </button>
+                  <button id="inv-act-trap" type="button" class="pixel-btn min-h-[62px] p-3 text-left flex flex-col justify-between">
+                    <div class="font-pixel text-[11px] font-bold text-white"><span class="kbd-badge inline-flex mr-1.5">2</span>DETONATE SCRAP GATE TRAP</div>
+                    <div class="font-mono text-[10px] text-[#9ca3af] mt-1 leading-tight">-1 Scrap → High Blast DMG</div>
+                  </button>
+                  <button id="inv-act-grenade" type="button" class="hidden col-span-2 pixel-btn-primary min-h-[54px] p-3 text-left">
+                    <div class="font-pixel text-[11px] font-bold text-white">💣 HURL FRAG GRENADE / PIPE BOMB (<span id="inv-grenade-count">0</span>)</div>
+                    <div class="font-mono text-[10px] text-[#e4e7ec] mt-0.5">Obliterates 62 Siege Strength &amp; collapses up to 2 assault waves with zero wall loss!</div>
+                  </button>
+                  <button id="inv-act-flank" type="button" class="pixel-btn min-h-[62px] p-3 text-left flex flex-col justify-between">
+                    <div id="inv-flank-title" class="font-pixel text-[11px] font-bold text-white"><span class="kbd-badge inline-flex mr-1.5">3</span>ROOFTOP LURE &amp; FLANK (D20)</div>
+                    <div class="font-mono text-[10px] text-[#9ca3af] mt-1 leading-tight">-6 SAT • Watchtower Boosted</div>
+                  </button>
+                  <button id="inv-act-fallback" type="button" class="pixel-btn min-h-[62px] p-3 text-left flex flex-col justify-between">
+                    <div class="font-pixel text-[11px] font-bold text-[#fca5a5]"><span class="kbd-badge inline-flex mr-1.5">4</span>RETREAT TO INNER SAFE-ROOM</div>
+                    <div class="font-mono text-[10px] text-[#9ca3af] mt-1 leading-tight">Saves HP • Outer Stash Exposed</div>
+                  </button>
+                </div>
+              </div>
+
+              <!-- PHASE 3: AFTER-ACTION REPORT PANEL -->
+              <div id="outcome-panel" class="hidden space-y-3">
+                <div class="pixel-subpanel p-3.5">
+                  <div class="flex items-center justify-between mb-2">
+                    <span class="font-pixel text-[11px] text-[#9ca3af]">OUTCOME REPORT</span>
+                    <span id="outcome-badge" class="px-2.5 py-0.5 font-pixel text-[11px] font-bold uppercase bg-[#121316] text-white border border-[#383d47]">
+                      SUCCESS
+                    </span>
+                  </div>
+
+                  <div id="outcome-dice-banner" class="hidden mb-2.5 p-2.5 bg-[#121316] border border-[#383d47] font-mono text-xs text-[#e4e7ec]"></div>
+
+                  <p id="outcome-text" class="font-sans text-sm sm:text-base text-[#e4e7ec] leading-relaxed whitespace-pre-line mb-2.5"></p>
+                  <div id="outcome-deltas" class="flex flex-wrap gap-1.5"></div>
+                </div>
+
+                <div class="space-y-2.5">
+                  <button id="btn-next-event-sameday" type="button" class="hidden w-full min-h-[54px] pixel-btn-primary py-3 px-4 font-pixel text-xs sm:text-sm font-bold uppercase tracking-wider">
+                    <span id="btn-next-event-label">PLAN NEXT ACTION (4 AP LEFT)</span> <span class="kbd-badge hidden sm:inline-flex ml-1.5">SPACE</span>
+                  </button>
+                  <button id="btn-next-day" type="button" class="w-full min-h-[52px] pixel-btn py-3 px-4 font-pixel text-xs sm:text-sm font-bold uppercase tracking-wider">
+                    ▶ <span id="btn-next-day-label">END DAY 1 &amp; PROCEED TO DAY 2</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- ==================== CENTER VIEW B: LIVING SECTOR 9 CAMPAIGN MAP ==================== -->
+            <div id="hud-panel-map" class="hidden space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2 font-pixel text-xs text-[#cbd2d9]">
+                <span id="map-current-zone-label" class="text-white truncate">📍 ST. MERCY CLINIC</span>
+                <span id="map-visited-badge" class="text-[#9ca3af] shrink-0">1/9 SCOUTED • 1 SECURED</span>
+              </div>
+
+              <!-- INTERACTIVE MAP LAYER FILTERS -->
+              <div id="map-layer-filters" class="flex flex-wrap items-center gap-1.5"></div>
+
+              <!-- INTEL & PIN CODE NOTEBOOK STRIP -->
+              <div id="map-intel-notebook" class="hidden bg-[#121316] border border-[#383d47] px-2.5 py-2 flex flex-wrap items-center gap-1.5 font-mono text-[10px]"></div>
+
+              <div class="grid grid-cols-1 xl:grid-cols-12 gap-3 items-start">
+                <div class="xl:col-span-7 relative w-full aspect-[4/3] bg-[#121316] border border-[#2e323b] overflow-hidden select-none">
+                  <img id="sector9-map-img" src="./images/sector_9_map.jpeg"
+                    alt="Sector 9 Tactical Map"
+                    class="w-full h-full object-cover opacity-50 grayscale contrast-125" />
+                  <div class="absolute inset-0 bg-gradient-to-t from-[#121316]/80 via-transparent to-[#121316]/30 pointer-events-none"></div>
+                  <svg id="sector9-map-routes" viewBox="0 0 100 100" preserveAspectRatio="none" class="absolute inset-0 w-full h-full pointer-events-none"></svg>
+                  <div id="sector9-map-overlays" class="absolute inset-0"></div>
+                  <div class="absolute bottom-1.5 left-2 right-2 flex items-center justify-between font-mono text-[9px] pointer-events-none">
+                    <span class="px-1.5 py-0.5 bg-[#121316] border border-[#383d47] text-white">🏕️ BASE • 🤝 ALLY • 📜 CACHE • ☠️ BOSS</span>
+                    <span class="px-1.5 py-0.5 bg-[#121316] border border-[#2e323b] text-[#9ca3af]">TAP NODE TO INSPECT</span>
+                  </div>
+                </div>
+
+                <div id="map-zone-inspector" class="xl:col-span-5 pixel-subpanel p-3 space-y-2.5">
+                  <div class="flex items-center justify-between gap-1">
+                    <span id="map-inspector-title" class="font-pixel text-xs font-bold text-white truncate">[MED] St. Mercy Triage Clinic</span>
+                    <span id="map-inspector-specialty" class="px-1.5 py-0.5 bg-[#121316] border border-[#2e323b] font-mono text-[9px] text-[#cbd2d9] shrink-0">🛡️ SECURED TERRITORY</span>
+                  </div>
+                  <p id="map-inspector-desc" class="font-mono text-xs text-[#9ca3af] leading-relaxed">
+                    Quarantine hospital wing. Aligns encounters toward medical triage, infection recovery, and Dr. Thorne / Field Medic arcs.
+                  </p>
+                  <div id="map-inspector-actions" class="pt-0.5"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ==================== CENTER VIEW C: GEAR, PACK & FIELD MAINTENANCE ==================== -->
+            <div id="hud-panel-gear" class="hidden space-y-3">
+              <!-- EQUIPPED WEAPON & ARMOR -->
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+                <div id="slot-weapon" class="pixel-subpanel p-3"></div>
+                <div id="slot-armor" class="pixel-subpanel p-3"></div>
+              </div>
+
+              <!-- AMMUNITION POUCH -->
+              <div id="backpack-ammo-pouch" class="pixel-subpanel p-3"></div>
+
+              <!-- TACTICAL PACK ITEMS -->
+              <div class="pixel-subpanel p-3 space-y-2">
+                <div class="flex items-center justify-between font-pixel text-xs text-white">
+                  <span id="backpack-cap-label">TACTICAL PACK (2/6 SLOTS)</span>
+                  <span class="font-mono text-[10px] text-[#9ca3af]">EQUIP OR SALVAGE</span>
+                </div>
+                <div id="gear-locker-list" class="grid grid-cols-1 md:grid-cols-2 gap-2"></div>
+              </div>
+
+              <!-- 0-AP FIELD MAINTENANCE & RECOVERY BENCH -->
+              <div class="pixel-subpanel p-3 space-y-2">
+                <div class="flex items-center justify-between font-pixel text-xs text-white">
+                  <span>🛠️ FIELD MAINTENANCE &amp; RECOVERY (0 AP)</span>
+                  <span class="font-mono text-[10px] text-[#9ca3af]">CONTEXT-AWARE</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2">
+                  <button id="act-repair" type="button" class="pixel-btn min-h-[54px] p-2.5 text-left">
+                    <div class="font-pixel text-[11px] text-white">🔧 FIELD GEAR REPAIR <span class="kbd-badge hidden sm:inline-flex">W</span></div>
+                    <div id="act-repair-sub" class="font-mono text-[10px] text-[#9ca3af] mt-0.5">-1 Scrp → +30% Dur (WPN 100% • ARM 100%)</div>
+                  </button>
+                  <button id="act-craft-lockpicks" type="button" class="pixel-btn min-h-[54px] p-2.5 text-left">
+                    <div class="font-pixel text-[11px] text-[#fbbf24]">🔑 FILE LOCKPICKS</div>
+                    <div id="act-craft-lockpicks-sub" class="font-mono text-[10px] text-[#9ca3af] mt-0.5">-1 Scrp → +2 Picks (Held: 2 • 55% Break)</div>
+                  </button>
+                  <button id="act-trauma-care" type="button" class="pixel-btn min-h-[54px] p-2.5 text-left">
+                    <div id="act-trauma-title" class="font-pixel text-[11px] text-white">🩹 TRAUMA &amp; ANTIVIRAL CARE</div>
+                    <div id="act-trauma-sub" class="font-mono text-[10px] text-[#9ca3af] mt-0.5">✔ No active bleeding or bite wounds</div>
+                  </button>
+                  <button id="act-rest" type="button" class="pixel-btn min-h-[54px] p-2.5 text-left">
+                    <div class="font-pixel text-[11px] text-white">🛌 CATCH BREATH <span class="kbd-badge hidden sm:inline-flex">R</span></div>
+                    <div id="act-rest-sub" class="font-mono text-[10px] text-[#9ca3af] mt-0.5">-1 Food → -35% FTG, +18 MOR</div>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- ==================== CENTER VIEW D: BASECAMP UPGRADES & STORAGE ==================== -->
+            <div id="hud-panel-basecamp" class="hidden space-y-3">
+              <!-- HOME BASECAMP LOCATION & NIGHTLY PASSIVE YIELD STRIP -->
+              <div id="basecamp-nightly-yield-strip" class="pixel-subpanel p-3 space-y-1.5 border border-[#383d47]"></div>
+
+              <!-- REMOTE SECTOR GATE: RETURN TO BASECAMP OR PITCH FIELD CAMP (⛺) -->
+              <div id="basecamp-remote-gate-banner" class="hidden pixel-subpanel p-3.5 space-y-2.5 border border-[#f59e0b]"></div>
+
+              <!-- ON-SITE BASECAMP COMMAND, EXPANSIONS, DRONE BAY, STORAGE & FACILITIES -->
+              <div id="basecamp-local-features-wrap" class="space-y-3">
+                <!-- MAIN BASECAMP COMMAND HQ LEVEL (UNLOCKS EXPANSIONS) -->
+                <div id="basecamp-main-tier-panel" class="pixel-subpanel p-3 space-y-2 border border-[#828f78]"></div>
+
+                <!-- PERIMETER WALL INTEGRITY & STASH SECURITY -->
+                <div class="pixel-subpanel p-3 space-y-2">
+                  <div class="flex flex-wrap items-center justify-between gap-2 font-pixel text-xs">
+                    <span id="basecamp-wall-label" class="text-white font-bold">WALL INTEGRITY: 100/100</span>
+                    <span id="basecamp-security-badge" class="font-mono text-[10px] font-bold text-[#fca5a5]">STASH SECURITY: 0% (EXPOSED)</span>
+                  </div>
+                  <div class="w-full h-2 bg-[#121316] border border-[#2e323b] overflow-hidden">
+                    <div id="basecamp-wall-bar" class="stat-bar-fill h-full bg-[#e4e7ec]" style="width: 100%;"></div>
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-2 pt-0.5">
+                    <span class="font-mono text-[10px] text-[#9ca3af]">Patch damaged walls or reinforce perimeter barricades (+DEF).</span>
+                    <div class="flex flex-wrap items-center gap-1.5">
+                      <button id="btn-repair-basecamp-walls" type="button" class="pixel-btn min-h-[40px] px-2.5 py-1 font-pixel text-[10px] uppercase">
+                        🧱 PATCH WALLS (-1 SCRP)
+                      </button>
+                      <button id="act-fortify" type="button" class="pixel-btn min-h-[40px] px-2.5 py-1 font-pixel text-[10px] uppercase">
+                        🛡️ FORTIFY PERIMETER (-2 SCRP → +15 DEF) <span class="kbd-badge hidden sm:inline-flex">B</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- UNLOCKABLE & UPGRADABLE BASECAMP EXPANSIONS (LV. 1-10) -->
+                <div class="pixel-subpanel p-3 space-y-2">
+                  <div class="flex items-center justify-between font-pixel text-xs text-white">
+                    <span>🏛️ BASECAMP EXPANSIONS (UNLOCKED BY BASECAMP HQ LEVEL)</span>
+                    <span class="font-mono text-[10px] text-[#9ca3af]">LV. 1–10 EACH</span>
+                  </div>
+                  <div id="basecamp-expansions-list" class="grid grid-cols-1 md:grid-cols-2 gap-2"></div>
+                </div>
+
+                <!-- LATE-PROGRESSION BASECAMP RECON DRONE BAY -->
+                <div class="pixel-subpanel p-3 space-y-2">
+                  <div class="flex flex-wrap items-center justify-between gap-2 font-pixel text-xs">
+                    <span class="text-white font-bold">🚁 TACTICAL RECON DRONE BAY</span>
+                    <span id="basecamp-drone-status-badge" class="px-2 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-[10px] text-[#9ca3af]">LOCKED (DAY 18+ OR WATCHTOWER LV.2)</span>
+                  </div>
+                  <p id="basecamp-drone-report-text" class="font-mono text-xs text-[#cbd2d9] leading-relaxed">
+                    Unlocks at Day 18+ or Watchtower Lv.2+. Scouts ahead around Basecamp to detect imminent Horde or Raider invasions and pre-arm early-warning defenses.
+                  </p>
+                  <div id="basecamp-drone-action-slot"></div>
+                </div>
+
+                <!-- BASECAMP SUPPLY CACHE -->
+                <div class="pixel-subpanel p-3 space-y-2">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-pixel text-xs text-white">📦 BASECAMP SUPPLY STORAGE CACHE</span>
+                    <span class="font-mono text-[10px] text-[#4ade80]">✔ AIRTIGHT: PREVENTS FOOD SPOILAGE</span>
+                  </div>
+                  <div id="basecamp-storage-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2"></div>
+                </div>
+
+                <!-- BASECAMP FACILITY UPGRADES -->
+                <div class="pixel-subpanel p-3 space-y-2">
+                  <div class="font-pixel text-xs text-white">🏗️ BASECAMP FACILITY IMPROVEMENTS (LV. 1–10)</div>
+                  <div id="basecamp-upgrades-list" class="grid grid-cols-1 md:grid-cols-2 gap-2"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ==================== CENTER VIEW E: COMMUNICATION RADIO TRANSCEIVER ==================== -->
+            <div id="hud-panel-radio" class="hidden space-y-3">
+              <!-- TACTICAL TRANSCEIVER HARDWARE CHASSIS -->
+              <div class="radio-chassis p-3 sm:p-4 space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[#2e323b] pb-2">
+                  <div class="flex items-center gap-2">
+                    <span class="px-2 py-0.5 bg-[#121316] border border-[#383d47] font-pixel text-[10px] text-[#cbd2d9]">AN/PRC-152 // SECTOR 9 COMMS</span>
+                    <span id="radio-signal-status" class="font-mono text-[10px] text-[#9ca3af]">○ STANDBY // NO ALLIES LOCKED</span>
+                  </div>
+                  <button id="btn-radio-scan" type="button" class="pixel-btn-primary min-h-[38px] px-2.5 py-1 font-pixel text-[10px] uppercase">
+                    📡 SCAN ALLIED FREQ
+                  </button>
+                </div>
+
+                <!-- TOP HARDWARE DECK: FREQUENCY MONITOR + ACOUSTIC SPEAKER + ROTARY KNOBS -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-3 items-stretch">
+                  <div class="md:col-span-6 radio-crt-screen p-3 flex flex-col justify-between space-y-2">
+                    <div class="flex items-center justify-between font-mono text-[10px] text-[#4ade80]/80">
+                      <span id="radio-channel-code">CH-01 // CMD NET</span>
+                      <span>FM • WIDEBAND</span>
+                    </div>
+                    <div class="flex items-baseline justify-between gap-2 my-1">
+                      <div id="radio-freq-display" class="font-mono text-2xl sm:text-3xl font-bold tracking-wider text-[#4ade80] drop-shadow">
+                        146.80 MHz
+                      </div>
+                      <div class="flex items-end gap-1 h-6" aria-hidden="true">
+                        <span class="radio-eq-bar w-1 bg-[#4ade80]" style="height: 35%; animation-delay: 0s;"></span>
+                        <span class="radio-eq-bar w-1 bg-[#4ade80]" style="height: 75%; animation-delay: 0.15s;"></span>
+                        <span class="radio-eq-bar w-1 bg-[#4ade80]" style="height: 55%; animation-delay: 0.3s;"></span>
+                        <span class="radio-eq-bar w-1 bg-[#4ade80]" style="height: 95%; animation-delay: 0.1s;"></span>
+                        <span class="radio-eq-bar w-1 bg-[#4ade80]" style="height: 45%; animation-delay: 0.25s;"></span>
+                      </div>
+                    </div>
+                    <div id="radio-intel-meta" class="font-mono text-[10px] text-[#a7f3d0] truncate border-t border-[#14532d] pt-1.5">
+                      CURRENT POSITION: ST. MERCY CLINIC • THREAT LEVEL: 15%
+                    </div>
+                  </div>
+
+                  <div class="md:col-span-3 bg-[#121316] border border-[#2e323b] p-2.5 flex flex-col items-center justify-between relative">
+                    <div class="font-pixel text-[9px] text-[#9ca3af] uppercase tracking-wider">SPEAKER</div>
+                    <div id="radio-speaker-grille" class="radio-speaker-grille w-full h-20 my-1 rounded-sm"></div>
+                    <div class="font-mono text-[9px] text-[#6b7280]">8Ω WEATHERPROOF</div>
+                  </div>
+
+                  <div class="md:col-span-3 bg-[#121316] border border-[#2e323b] p-2.5 flex flex-col items-center justify-between space-y-2">
+                    <div class="font-pixel text-[9px] text-[#9ca3af] uppercase tracking-wider">FREQ TUNER</div>
+                    <button id="btn-radio-dial-knob" type="button" title="Click to Step Frequency Band"
+                      class="radio-rotary-knob w-14 h-14 rounded-full flex items-center justify-center relative cursor-pointer">
+                      <span id="radio-tuning-knob-needle" class="radio-knob-needle"></span>
+                    </button>
+                    <div class="grid grid-cols-2 gap-1.5 w-full">
+                      <button id="btn-radio-prev" type="button" class="pixel-btn min-h-[38px] px-1.5 py-0.5 font-pixel text-[10px]" title="Previous Frequency">◄ CH</button>
+                      <button id="btn-radio-next" type="button" class="pixel-btn min-h-[38px] px-1.5 py-0.5 font-pixel text-[10px]" title="Next Frequency">CH ►</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div id="radio-channel-presets" class="grid grid-cols-2 sm:grid-cols-4 gap-1.5"></div>
+
+                <!-- INCOMING TRANSMISSION SPEECH BUBBLE (COMIC-BOOK THEME) -->
+                <div id="radio-speech-bubble" class="radio-speech-bubble p-3 sm:p-3.5 bg-[#121316] border border-[#383d47] space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span id="radio-speech-sender" class="font-pixel text-[10px] font-bold text-[#38bdf8] uppercase">
+                      🎖️ SECTOR 9 COMMAND NET
+                    </span>
+                    <span class="font-mono text-[9px] text-[#9ca3af]">LIVE VOICE</span>
+                  </div>
+                  <p id="radio-speech-text" class="font-sans text-xs sm:text-sm text-[#e4e7ec] leading-relaxed italic">
+                    "Awaiting allied survivor handshake..."
+                  </p>
+
+                  <div class="bg-[#181a1f] border border-[#2e323b] px-2.5 py-2 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div id="radio-player-reply-text" class="font-mono text-[11px] text-[#cbd2d9] leading-snug">
+                      🎙️ MERCER [CHECK]: "Sector 9 Command Net, radio check, over."
+                    </div>
+                    <button type="button" data-action="radio-reply" class="pixel-btn min-h-[40px] px-2.5 py-1 font-pixel text-[10px] shrink-0">
+                      🎙️ REPLY ON MIC
+                    </button>
+                  </div>
+
+                  <div id="radio-action-slot" class="pt-1"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ==================== CENTER VIEW F: OVERSEER, QUEST BOARD & UNIT ==================== -->
+            <div id="hud-panel-contacts" class="hidden space-y-3">
+              <div id="overseer-npc-card" class="pixel-subpanel p-3 space-y-2">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="font-pixel text-xs font-bold text-white">🎖️ OVERSEER COMMANDER VANCE</span>
+                  <span id="overseer-rep-badge" class="px-2 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-[10px] text-[#cbd2d9]">STANDING: 0 • RECRUIT</span>
+                </div>
+                <p id="overseer-dialogue-text" class="font-mono text-xs text-[#cbd2d9] leading-relaxed">
+                  "Sector 9 Command online. Complete field contracts to earn priority supply drops and extraction clearance."
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-0.5">
+                  <button id="btn-overseer-briefing" type="button" class="pixel-btn min-h-[46px] px-3 py-1.5 font-pixel text-[11px]">
+                    📡 COMMAND BRIEFING (-3% THREAT)
+                  </button>
+                  <button id="btn-overseer-requisition" type="button" class="pixel-btn-primary min-h-[46px] px-3 py-1.5 font-pixel text-[11px]">
+                    📦 SUPPLY REQUISITION (15 REP)
+                  </button>
+                </div>
+              </div>
+
+              <div class="pixel-subpanel p-3 space-y-2">
+                <div class="flex items-center justify-between font-pixel text-xs text-white">
+                  <span>📋 SECTOR 9 QUEST BOARD</span>
+                  <span id="quest-board-count-badge" class="font-mono text-xs text-[#9ca3af]">0/2 ACTIVE</span>
+                </div>
+                <div id="quest-board-cooldown-banner" class="hidden bg-[#121316] border border-[#383d47] px-2.5 py-1.5 font-mono text-[10px] text-[#fbbf24]"></div>
+                <div id="quest-board-list" class="grid grid-cols-1 md:grid-cols-2 gap-2"></div>
+              </div>
+
+              <div class="pixel-subpanel p-3 space-y-2">
+                <div class="font-pixel text-xs text-white">👥 SURVIVOR CONTACTS &amp; ALLIANCES (MAX 2 ACTIVE)</div>
+                <div id="recurring-contacts-list" class="grid grid-cols-1 md:grid-cols-2 gap-2"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 3: ENDGAME / EPILOGUE ==================== -->
+    <section id="screen-gameover" class="hidden max-w-4xl mx-auto">
+      <div class="pixel-panel overflow-hidden">
+        <div class="bg-[#1f2229] border-b border-[#2e323b] px-4 py-2.5 flex flex-wrap items-center justify-between gap-2">
+          <span id="end-status-pill" class="px-2.5 py-0.5 font-pixel text-xs font-bold uppercase bg-[#121316] text-white border border-[#383d47]">
+            FALLEN // DAY 1 OF 100
+          </span>
+          <span id="end-archetype-pill" class="font-pixel text-xs text-[#cbd2d9]">Mercer • Field Medic</span>
+        </div>
+
+        <div class="p-4 sm:p-6 space-y-4">
+          <div>
+            <h2 id="end-title" class="font-pixel text-base sm:text-lg font-bold text-white">RUN CONCLUDED</h2>
+            <p id="end-narrative" class="font-sans text-sm sm:text-base text-[#cbd2d9] mt-2 leading-relaxed"></p>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+            <div class="pixel-subpanel p-2.5">
+              <div class="font-pixel text-[10px] text-[#9ca3af]">DAYS SURVIVED</div>
+              <div id="end-stat-days" class="font-mono text-sm font-bold text-white mt-1">1 / 100</div>
+            </div>
+            <div class="pixel-subpanel p-2.5">
+              <div class="font-pixel text-[10px] text-[#9ca3af]">FINAL HEALTH</div>
+              <div id="end-stat-health" class="font-mono text-sm font-bold text-white mt-1">0%</div>
+            </div>
+            <div class="pixel-subpanel p-2.5">
+              <div class="font-pixel text-[10px] text-[#9ca3af]">MORALE / DEF</div>
+              <div id="end-stat-morale" class="font-mono text-sm font-bold text-white mt-1">0 / 0</div>
+            </div>
+            <div class="pixel-subpanel p-2.5">
+              <div class="font-pixel text-[10px] text-[#9ca3af]">ALIGNMENT</div>
+              <div id="end-stat-karma" class="font-mono text-sm font-bold text-white mt-1">Neutral (0)</div>
+            </div>
+          </div>
+
+          <!-- ZERO-DATABASE VANGUARD PASSPORT CODE & RANK CARD -->
+          <div class="pixel-subpanel p-3.5 space-y-2.5 border border-[#828f78]">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-pixel text-xs font-bold text-white">🎖️ VANGUARD LADDER &amp; PASSPORT CODE</span>
+              <span id="end-vanguard-rank-badge" class="px-2 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-[10px] font-bold text-[#4ade80]">🎖️ TIER I: QUARANTINE RECRUIT • 0 RR</span>
+            </div>
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2 bg-[#121316] border border-[#2e323b] p-2">
+              <code id="end-passport-code" class="font-mono text-xs font-bold text-[#fbbf24] break-all select-all">DR9-MERCER-MED-D1-X0-B0-HQ1-STD-50-0000</code>
+              <button id="btn-copy-passport-code" type="button" class="pixel-btn-primary min-h-[42px] px-3 py-1 font-pixel text-[10px] font-bold uppercase shrink-0">
+                🔗 COPY CHALLENGE LINK
+              </button>
+            </div>
+            <div class="font-mono text-[10px] text-[#9ca3af]">
+              Checksum-verified run token &amp; 1-click challenge URL (zero server required). Share with friends or paste into <strong>🏆 LADDER → Import Rival Code</strong> to compare runs!
+            </div>
+          </div>
+
+          <div class="pixel-subpanel p-3.5">
+            <div class="flex items-center justify-between mb-2">
+              <span class="font-pixel text-xs text-white">SHARE SURVIVAL RECORD</span>
+              <span id="share-feedback-badge" class="font-pixel text-xs text-[#9ca3af]"></span>
+            </div>
+            <pre id="end-share-preview" class="font-mono text-xs text-[#e4e7ec] bg-[#121316] p-3 border border-[#2e323b] whitespace-pre-wrap mb-2.5 leading-relaxed"></pre>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <button id="btn-share-copy" type="button" class="pixel-btn min-h-[48px] py-2 px-3 font-pixel text-xs">
+                📋 COPY SURVIVAL RECORD
+              </button>
+              <button id="btn-share-native" type="button" class="pixel-btn min-h-[48px] py-2 px-3 font-pixel text-xs">
+                🔗 SHARE RECORD
+              </button>
+            </div>
+          </div>
+
+          <button id="btn-play-again" type="button" class="w-full min-h-[52px] pixel-btn-primary py-3 px-4 font-pixel text-xs sm:text-sm font-bold uppercase tracking-wider">
+            ▶ START NEW EXPEDITION
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- DESKTOP DRAGGABLE FLOATING SUPPLY & LOOT LOG WINDOW -->
+  <div id="desktop-floating-loot-window" aria-label="Supply and Loot Log"
+    class="hidden fixed z-40 w-80 max-w-[92vw] pixel-panel overflow-hidden select-none">
+    <div id="floating-loot-drag-handle" title="Drag to move Supply & Loot Log anywhere on screen"
+      class="bg-[#1f2229] px-3 py-2 flex items-center justify-between gap-2 cursor-move">
+      <div class="flex items-center gap-1.5 min-w-0">
+        <span class="text-xs text-[#9ca3af]">⠿</span>
+        <span class="font-pixel text-[11px] font-bold text-white uppercase truncate">📦 SUPPLY &amp; LOOT LOG</span>
+        <span id="floating-loot-count" class="px-1.5 py-0.5 bg-[#121316] font-mono text-[10px] text-[#cbd2d9]">0</span>
+      </div>
+      <div class="flex items-center gap-1 shrink-0">
+        <button id="btn-reset-floating-loot" type="button" title="Reset Window Position"
+          class="pixel-btn px-1.5 py-0.5 font-pixel text-[9px]">⌖</button>
+        <button id="btn-close-floating-loot" type="button" title="Hide Loot Log Window [Hotkey: L]"
+          class="pixel-btn px-2 py-0.5 font-pixel text-[10px]">✕</button>
+      </div>
+    </div>
+    <div id="floating-loot-log-body" class="p-2.5 bg-[#121316] font-mono text-xs space-y-1.5 max-h-60 overflow-y-auto select-text">
+      <div class="text-[#9ca3af] italic">No supplies or gear logged yet...</div>
+    </div>
+  </div>
+
+  <!-- MOBILE & TABLET STICKY THUMB-ZONE NAVIGATION DOCK -->
+  <nav id="mobile-quick-dock" aria-label="Mobile Tactical Navigation" class="hidden lg:hidden fixed bottom-0 inset-x-0 z-40 bg-[#121316]/95 backdrop-blur-sm border-t border-[#383d47] grid grid-cols-7 pb-[env(safe-area-inset-bottom)] shadow-2xl">
+    <button id="mob-jump-scene" type="button" data-mob-tab="ops" class="mob-dock-btn mob-dock-active min-h-[60px] py-1.5 px-0.5 font-pixel text-[8px] sm:text-[9px] text-[#9ca3af] border-r border-[#2e323b] flex flex-col items-center justify-center gap-1">
+      <span class="text-base leading-none">⚔️</span>
+      <span>OPS</span>
+    </button>
+    <button id="mob-jump-hud" type="button" data-mob-tab="vitals" class="mob-dock-btn min-h-[60px] py-1.5 px-0.5 font-pixel text-[8px] sm:text-[9px] text-[#9ca3af] border-r border-[#2e323b] flex flex-col items-center justify-center gap-1">
+      <span class="text-base leading-none">❤️</span>
+      <span>VITALS</span>
+    </button>
+    <button id="mob-jump-map" type="button" data-mob-tab="map" class="mob-dock-btn min-h-[60px] py-1.5 px-0.5 font-pixel text-[8px] sm:text-[9px] text-[#9ca3af] border-r border-[#2e323b] flex flex-col items-center justify-center gap-1">
+      <span class="text-base leading-none">🗺️</span>
+      <span>MAP</span>
+    </button>
+    <button id="mob-jump-gear" type="button" data-mob-tab="gear" class="mob-dock-btn min-h-[60px] py-1.5 px-0.5 font-pixel text-[8px] sm:text-[9px] text-[#9ca3af] border-r border-[#2e323b] flex flex-col items-center justify-center gap-1">
+      <span class="text-base leading-none">🎒</span>
+      <span>GEAR</span>
+    </button>
+    <button id="mob-jump-base" type="button" data-mob-tab="basecamp" class="mob-dock-btn min-h-[60px] py-1.5 px-0.5 font-pixel text-[8px] sm:text-[9px] text-[#9ca3af] border-r border-[#2e323b] flex flex-col items-center justify-center gap-1">
+      <span class="text-base leading-none">🏗️</span>
+      <span>BASE</span>
+    </button>
+    <button id="mob-jump-radio" type="button" data-mob-tab="radio" class="mob-dock-btn min-h-[60px] py-1.5 px-0.5 font-pixel text-[8px] sm:text-[9px] text-[#9ca3af] border-r border-[#2e323b] flex flex-col items-center justify-center gap-1">
+      <span class="text-base leading-none">📻</span>
+      <span>RADIO</span>
+    </button>
+    <button id="mob-jump-allies" type="button" data-mob-tab="contacts" class="mob-dock-btn min-h-[60px] py-1.5 px-0.5 font-pixel text-[8px] sm:text-[9px] text-[#9ca3af] flex flex-col items-center justify-center gap-1">
+      <span class="text-base leading-none">👥</span>
+      <span>UNIT</span>
+    </button>
+  </nav>
+
+  <!-- MOBILE COMBAT BOTTOM ACTION MENU (REPLACES BOTTOM NAV DOCK DURING ACTIVE COMBAT) -->
+  <div id="mobile-combat-bottom-dock" aria-label="Mobile Combat Actions"
+    class="hidden lg:hidden fixed bottom-0 inset-x-0 z-40 bg-[#181a1f]/98 backdrop-blur-sm border-t-2 border-[#828f78] p-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] space-y-1.5 shadow-2xl"></div>
+
+  <!-- MODAL: ZERO-DATABASE VANGUARD LADDER & WEEKLY SEED -->
+  <div id="modal-vanguard-ladder" class="hidden fixed inset-0 z-50 bg-black/85 flex items-center justify-center p-4">
+    <div class="pixel-panel max-w-2xl w-full max-h-[90dvh] flex flex-col overflow-hidden border border-[#f59e0b]">
+      <div class="bg-[#1f2229] border-b border-[#2e323b] px-4 py-3 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span class="font-pixel text-xs sm:text-sm font-bold text-[#fbbf24]">🏆 SECTOR 9 VANGUARD LADDER</span>
+          <span class="px-2 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-[10px] text-[#4ade80]">ZERO-SERVER // CLIENT VERIFIED</span>
+        </div>
+        <button id="btn-close-ladder" type="button" class="pixel-btn min-h-[40px] px-2.5 py-1 font-pixel text-xs">✕ CLOSE</button>
+      </div>
+
+      <div class="p-4 overflow-y-auto space-y-3">
+        <!-- WEEKLY DIRECTIVE SEED BANNER -->
+        <div id="ladder-weekly-banner" class="pixel-subpanel p-3 bg-[#1a1812] border border-[#f59e0b]/70"></div>
+
+        <!-- LADDER FILTER TABS & EXTRACTION MASTERY -->
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5">
+            <button id="ladder-tab-overall" type="button" class="pixel-btn-primary min-h-[40px] px-3 py-1 font-pixel text-[10px] uppercase">🏆 OVERALL LADDER</button>
+            <button id="ladder-tab-weekly" type="button" class="pixel-btn min-h-[40px] px-3 py-1 font-pixel text-[10px] uppercase">📅 WEEKLY SEED</button>
+            <button id="ladder-tab-rivals" type="button" class="pixel-btn min-h-[40px] px-3 py-1 font-pixel text-[10px] uppercase">🤝 MY RUNS &amp; RIVALS</button>
+          </div>
+          <div id="ladder-mastery-strip" class="flex flex-wrap items-center gap-1.5"></div>
+        </div>
+
+        <!-- LEADERBOARD STANDINGS -->
+        <div id="ladder-leaderboard-rows" class="space-y-1.5 max-h-72 overflow-y-auto pr-1"></div>
+
+        <!-- IMPORT RIVAL VANGUARD PASSPORT CODE -->
+        <div class="pixel-subpanel p-3 space-y-1.5 bg-[#121316]">
+          <div class="font-pixel text-[11px] text-white uppercase">+ IMPORT RIVAL VANGUARD PASSPORT CODE</div>
+          <div class="flex flex-col sm:flex-row gap-2">
+            <input id="input-rival-passport-code" type="text" placeholder="Paste code e.g. DR9-VANCE-VET-D100-X1-B5-HQ9-STD-11650-A4C1"
+              class="flex-1 min-h-[44px] bg-[#181a1f] border border-[#383d47] px-3 py-1 font-mono text-base sm:text-xs text-white focus:outline-none focus:border-[#fbbf24]" />
+            <button id="btn-import-rival-code" type="button" class="pixel-btn-primary min-h-[44px] px-4 py-1.5 font-pixel text-xs font-bold uppercase shrink-0">
+              ✔ VERIFY &amp; ADD RIVAL
+            </button>
+          </div>
+          <div id="rival-import-feedback" class="font-mono text-[10px] text-[#9ca3af]">
+            Every code includes an FNV-1a cryptographic integrity signature to prevent manual score tampering.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: BUILD VERSION & PATCH CHANGELOG -->
+  <div id="modal-changelog" class="hidden fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
+    <div class="pixel-panel max-w-2xl w-full max-h-[88dvh] flex flex-col overflow-hidden border border-[#6b7280]">
+      <div class="bg-[#1f2229] border-b border-[#2e323b] px-4 py-3 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span class="font-pixel text-xs sm:text-sm font-bold text-white">📜 VERSION &amp; PATCH LOG</span>
+          <span id="changelog-modal-version" class="px-2 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-[10px] font-bold text-[#cbd2d9]">v4.5.0 (2026.12.06)</span>
+        </div>
+        <button id="btn-close-changelog" type="button" class="pixel-btn min-h-[40px] px-2.5 py-1 font-pixel text-xs">✕ CLOSE <span class="kbd-badge hidden sm:inline-flex ml-1">ESC</span></button>
+      </div>
+      <div id="changelog-entries-list" class="p-4 space-y-3.5 overflow-y-auto font-sans text-xs sm:text-sm text-[#cbd2d9]"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: ABORT RUN CONFIRMATION -->
+  <div id="modal-confirm" class="hidden fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
+    <div class="pixel-panel max-w-sm w-full max-h-[90dvh] overflow-y-auto p-4 sm:p-5 space-y-3.5">
+      <div class="font-pixel text-sm font-bold text-white">ABORT CURRENT EXPEDITION?</div>
+      <p class="font-sans text-sm text-[#cbd2d9] leading-relaxed">Your current 100-day progress will be lost and you will return to the survivor setup screen.</p>
+      <div class="flex justify-end gap-2.5">
+        <button id="btn-cancel-modal" type="button" class="pixel-btn min-h-[46px] px-3.5 py-1.5 font-pixel text-xs">CANCEL</button>
+        <button id="btn-confirm-restart" type="button" class="pixel-btn min-h-[46px] px-3.5 py-1.5 font-pixel text-xs">CONFIRM ABORT</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: TACTICAL PACK CAPACITY / LOOT SWAP -->
+  <div id="modal-loot-choice" class="hidden fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
+    <div class="pixel-panel max-w-md w-full max-h-[90dvh] overflow-y-auto p-4 sm:p-5 space-y-3.5">
+      <div class="flex items-center justify-between">
+        <span class="font-pixel text-sm font-bold text-white">TACTICAL PACK FULL</span>
+        <span id="loot-modal-cap-badge" class="font-pixel text-xs text-[#9ca3af]">PACK 6/6</span>
+      </div>
+      <p id="loot-modal-reason" class="font-sans text-sm text-[#cbd2d9]">Choose whether to swap or dismantle the newly discovered gear:</p>
+      <div id="loot-modal-new-item" class="pixel-subpanel p-3"></div>
+      <div id="loot-modal-compare" class="pixel-subpanel p-3 bg-[#121316]"></div>
+      <div id="loot-modal-options" class="space-y-2"></div>
+      <button id="btn-loot-salvage-new" type="button" class="w-full min-h-[48px] pixel-btn p-2.5 font-pixel text-xs">
+        DISMANTLE NEW FIND FOR +1 SCRAP
+      </button>
+    </div>
+  </div>
+
+  <!-- MODAL: WEAPON & ARMOR LOOT COMPARISON -->
+  <div id="modal-gear-compare" class="hidden fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
+    <div class="pixel-panel max-w-lg w-full max-h-[90dvh] overflow-y-auto p-4 sm:p-5 space-y-3.5 border border-[#6b7280]">
+      <div class="flex items-center justify-between gap-2">
+        <span id="gear-compare-header" class="font-pixel text-xs sm:text-sm font-bold text-white">⚖️ EQUIPMENT COMPARISON</span>
+        <span id="gear-compare-slot-badge" class="px-2 py-0.5 bg-[#121316] border border-[#2e323b] font-mono text-[10px] text-[#cbd2d9] uppercase">WEAPON</span>
+      </div>
+      <p id="gear-compare-reason" class="font-sans text-sm text-[#cbd2d9]">Compare the discovered gear against your active loadout:</p>
+      <div id="gear-compare-body" class="space-y-2.5"></div>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1">
+        <button id="btn-compare-equip" type="button" class="pixel-btn-primary min-h-[48px] p-2.5 font-pixel text-xs font-bold uppercase">
+          <span class="kbd-badge hidden sm:inline-flex mr-1">1</span>EQUIP NOW
+        </button>
+        <button id="btn-compare-stow" type="button" class="pixel-btn min-h-[48px] p-2.5 font-pixel text-xs uppercase">
+          <span class="kbd-badge hidden sm:inline-flex mr-1">2</span>STOW IN PACK
+        </button>
+        <button id="btn-compare-scrap" type="button" class="pixel-btn min-h-[48px] p-2.5 font-pixel text-xs uppercase">
+          <span class="kbd-badge hidden sm:inline-flex mr-1">3</span>SALVAGE (+1)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: OVERWRITE SLOT 1 SAVE CONFIRMATION -->
+  <div id="modal-overwrite-save" class="hidden fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
+    <div class="pixel-panel max-w-md w-full max-h-[90dvh] overflow-y-auto p-4 sm:p-5 space-y-3.5 border border-[#828f78]">
+      <div class="flex items-center justify-between gap-2">
+        <span class="font-pixel text-sm font-bold text-white">⚠️ OVERWRITE SAVE SLOT 1?</span>
+        <span class="px-2 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-[10px] text-[#fbbf24]">1-SLOT LIMIT</span>
+      </div>
+      <p id="overwrite-save-desc" class="font-sans text-sm text-[#cbd2d9] leading-relaxed">
+        An active expedition is currently stored in Save Slot 1. Starting a new run will permanently replace it.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-end gap-2">
+        <button id="btn-overwrite-cancel" type="button" class="pixel-btn min-h-[44px] px-3 py-1.5 font-pixel text-xs uppercase">CANCEL</button>
+        <button id="btn-overwrite-resume" type="button" class="pixel-btn-primary min-h-[44px] px-3 py-1.5 font-pixel text-xs font-bold uppercase">▶ RESUME EXISTING</button>
+        <button id="btn-overwrite-confirm" type="button" class="pixel-btn min-h-[44px] px-3 py-1.5 font-pixel text-xs text-[#fca5a5] border-[#ef4444]/60 uppercase">OVERWRITE &amp; START</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: INTERACTIVE TACTICAL PUZZLE, MANUAL LOCKPICK & VAULT DIAL -->
+  <div id="modal-tactical-puzzle" class="hidden fixed inset-0 z-50 bg-black/85 flex items-center justify-center p-4">
+    <div class="pixel-panel max-w-lg w-full max-h-[90dvh] flex flex-col overflow-hidden border border-[#fbbf24]/80">
+      <div class="bg-[#1f2229] border-b border-[#2e323b] px-4 py-3 flex items-center justify-between gap-2">
+        <span id="puzzle-modal-title" class="font-pixel text-xs sm:text-sm font-bold text-white uppercase">🔐 MANUAL LOCK &amp; VAULT BYPASS</span>
+        <span id="puzzle-modal-badge" class="px-2 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-[10px] text-[#fbbf24]">ACTIVE</span>
+      </div>
+      <div class="p-4 overflow-y-auto space-y-3">
+        <p id="puzzle-modal-subtitle" class="font-sans text-xs sm:text-sm text-[#cbd2d9] leading-relaxed"></p>
+        <div id="puzzle-modal-body" class="space-y-2.5"></div>
+        <div id="puzzle-modal-feedback" class="p-2.5 bg-[#121316] border border-[#383d47] font-mono text-xs text-[#e4e7ec] leading-relaxed"></div>
+      </div>
+      <div class="bg-[#121316] border-t border-[#2e323b] px-4 py-2.5 flex justify-end">
+        <button type="button" data-puzzle-act="close-puzzle" class="pixel-btn min-h-[42px] px-3 py-1 font-pixel text-xs uppercase">
+          ✕ STEP BACK FROM LOCK
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: PRE-RUN SURVIVOR PROLOGUE BRIEFING -->
+  <div id="modal-prologue-story" class="hidden fixed inset-0 z-50 bg-black/85 flex items-center justify-center p-4">
+    <div class="pixel-panel max-w-2xl w-full max-h-[90dvh] flex flex-col overflow-hidden border border-[#828f78]">
+      <div class="bg-[#1f2229] border-b border-[#2e323b] px-4 py-3 flex items-center justify-between gap-2">
+        <span id="prologue-modal-title" class="font-pixel text-xs sm:text-sm font-bold text-white uppercase tracking-wider">PROLOGUE // MERCER — FIELD MEDIC</span>
+        <span id="prologue-modal-subtitle" class="px-2 py-0.5 bg-[#121316] border border-[#383d47] font-mono text-[10px] text-[#cbd2d9] shrink-0">DAY 00 // INSERTION</span>
+      </div>
+      <div class="p-4 sm:p-6 overflow-y-auto space-y-4">
+        <div id="prologue-zone-banner" class="hidden relative w-full h-32 sm:h-44 bg-[#121316] border border-[#383d47] overflow-hidden">
+          <img id="prologue-zone-img" src="" alt="Starting Sector 9 Insertion Zone" class="w-full h-full object-cover opacity-85" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#121316] via-transparent to-transparent pointer-events-none"></div>
+          <span id="prologue-zone-caption" class="absolute bottom-2 left-3 px-2 py-0.5 bg-[#121316]/90 border border-[#383d47] font-mono text-[10px] text-white uppercase">INSERTION POINT</span>
+        </div>
+        <p id="prologue-modal-text" class="font-sans text-sm sm:text-base text-[#e4e7ec] leading-relaxed whitespace-pre-line"></p>
+      </div>
+      <div class="bg-[#121316] border-t border-[#2e323b] px-4 py-3 flex items-center justify-end gap-2.5">
+        <button id="btn-prologue-back" type="button" class="pixel-btn min-h-[46px] px-3.5 py-2 font-pixel text-xs uppercase">
+          ← CHANGE ROSTER
+        </button>
+        <button id="btn-prologue-deploy" type="button" class="pixel-btn-primary min-h-[46px] px-4 py-2 font-pixel text-xs sm:text-sm font-bold uppercase tracking-wider">
+          ▶ ENTER SECTOR 9 (DAY 1)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEQUENTIAL ORDERED CORE & MODULAR EXPANSION SCRIPTS -->
+  <script>
+    (function loadFreshScripts() {
+      var bust = window.__DR_CACHE_BUST__ || 'v4.5.0-20261206';
+      if (typeof window.triggerRosterSpeechBubble !== 'function') {
+        window.triggerRosterSpeechBubble = function () { return ''; };
+      }
+      var scripts = [
+        'sound_fx.js',
+        'zones.js',
+        'weapons.js',
+        'loot_drops.js',
+        'dungeons.js',
+        'quests.js',
+        'archetypes_roster.js',
+        'survivor_speeches.js',
+        'events.js',
+        'supply_drops.js',
+        'basecamp.js',
+        'radio_comms.js',
+        'save_system.js',
+        'ammo_pouch.js',
+        'combat_engine.js',
+        'puzzles_locks.js',
+        'ranking_ladder.js',
+        'ui_renderer.js',
+        'game.js',
+        'enemies_roster.js',
+        'scenarios_expansion.js',
+        'morality_trauma_expansion.js',
+        'recurring_characters.js',
+        'loot_expansion.js'
+      ];
+      var fenceOpenRe = new RegExp('^`{3}[a-zA-Z0-9_-]*[^\\n]*\\n?');
+      var headerLineRe = new RegExp('^(?:javascript|js|html|css):[^\\n]+\\n', 'i');
+      var fenceCloseRe = new RegExp('\\n?`{3}(?:eof)?\\s*$');
+      function stripMarkdownFences(rawText) {
+        var s = String(rawText || '').trim();
+        s = s.replace(fenceOpenRe, '').replace(headerLineRe, '').replace(fenceCloseRe, '').trim();
+        return s;
+      }
+      function bootDeadReckoning() {
+        if (typeof syncExpansionScenarios === 'function') syncExpansionScenarios();
+        if (typeof syncExpansionGear === 'function') syncExpansionGear();
+        if (typeof initSetupScreen === 'function') initSetupScreen();
+        var loader = document.getElementById('dr-boot-loader');
+        var bar = document.getElementById('dr-boot-progress-bar');
+        var pctEl = document.getElementById('dr-boot-pct');
+        var txtEl = document.getElementById('dr-boot-status-text');
+        if (bar) bar.style.width = '100%';
+        if (pctEl) pctEl.textContent = '100%';
+        if (txtEl) txtEl.textContent = 'SECTOR 9 READY';
+        if (loader) {
+          loader.style.opacity = '0';
+          loader.style.pointerEvents = 'none';
+          setTimeout(function () { loader.classList.add('hidden'); }, 300);
+        }
+      }
+      var loadedCount = 0;
+      var totalScripts = scripts.length;
+      Promise.all(
+        scripts.map(function (src) {
+          return fetch(src + '?v=' + bust)
+            .then(function (res) {
+              loadedCount += 1;
+              var pct = Math.min(96, Math.round((loadedCount / totalScripts) * 96));
+              var bar = document.getElementById('dr-boot-progress-bar');
+              var pctEl = document.getElementById('dr-boot-pct');
+              var txtEl = document.getElementById('dr-boot-status-text');
+              if (bar) bar.style.width = pct + '%';
+              if (pctEl) pctEl.textContent = pct + '%';
+              if (txtEl) txtEl.textContent = 'LOADING ' + src.toUpperCase() + '...';
+              var ctype = (res.headers.get('content-type') || '').toLowerCase();
+              if (!res.ok || ctype.indexOf('text/html') !== -1) return { src: src, code: '' };
+              return res.text().then(function (txt) { return { src: src, code: txt }; });
+            })
+            .catch(function () { return { src: src, code: '' }; });
+        })
+      ).then(function (entries) {
+        for (var i = 0; i < entries.length; i++) {
+          var item = entries[i];
+          var trimmed = stripMarkdownFences(item.code);
+          if (!trimmed || trimmed.charAt(0) === '<' || trimmed.indexOf('---') === 0) continue;
+          try {
+            new Function(trimmed);
+            var el = document.createElement('script');
+            el.setAttribute('data-source-file', item.src);
+            el.textContent = trimmed + '\n//# sourceURL=' + item.src;
+            document.body.appendChild(el);
+          } catch (scriptErr) {
+            console.error('[DeadReckoning] Syntax/Runtime error in ' + item.src + ':', scriptErr);
+          }
+        }
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', bootDeadReckoning);
+        } else {
+          bootDeadReckoning();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

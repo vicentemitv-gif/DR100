@@ -1,0 +1,337 @@
+/**
+ * ============================================================================
+ * DEAD RECKONING: 100-DAY SURVIVAL SIMULATOR — BASE TACTICAL STYLESHEET (v4.5.0)
+ *   - Flat minimal surfaces, clean 1px borders, zero drop-shadow clutter
+ *   - Sector 9 Shimmer Skeleton Loader (.dr-skeleton)
+ *   - Weather Atmospheric Scene Overlays (Rain, Frost, Heatwave, Spore)
+ *   - D20 Rolling Dice Animation & Tactical Radio CRT Aesthetics
+ *   - Responsive Desktop & Mobile Viewport Rules
+ * ============================================================================
+ */
+
+:root {
+  --bg-obsidian: #121316;
+  --surface-charcoal: #181a1f;
+  --surface-elevated: #1f2229;
+  --surface-hover: #262a33;
+  --border-subtle: #2e323b;
+  --border-strong: #383d47;
+  --accent-olive: #828f78;
+  --text-primary: #e4e7ec;
+  --text-secondary: #cbd2d9;
+  --text-muted: #9ca3af;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.font-pixel {
+  font-family: 'Play', 'Inter', sans-serif;
+  letter-spacing: 0.03em;
+}
+
+/* ==================== FLAT MINIMAL PANELS & SURFACES ==================== */
+.pixel-panel {
+  background-color: var(--surface-charcoal);
+  border: 1px solid var(--border-subtle);
+}
+
+.pixel-subpanel {
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+/* ==================== FLAT TACTICAL BUTTONS ==================== */
+.pixel-btn {
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  transition: background-color 0.14s ease, border-color 0.14s ease, transform 0.08s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+.pixel-btn:hover:not(:disabled) {
+  background-color: var(--surface-hover);
+  border-color: #6b7280;
+}
+
+.pixel-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.pixel-btn:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.pixel-btn-primary {
+  background-color: #293327;
+  border: 1px solid var(--accent-olive);
+  color: #ffffff;
+  transition: background-color 0.14s ease, border-color 0.14s ease, transform 0.08s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+.pixel-btn-primary:hover:not(:disabled) {
+  background-color: #344231;
+  border-color: #a3b396;
+}
+
+.pixel-btn-primary:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.pixel-btn-primary:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+/* ==================== BADGES, KBD SHORTCUTS & BARS ==================== */
+.kbd-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  background-color: var(--bg-obsidian);
+  border: 1px solid var(--border-strong);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  line-height: 1;
+}
+
+.mil-badge-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 6px;
+  background-color: var(--bg-obsidian);
+  border: 1px solid var(--border-strong);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.stat-bar-fill {
+  transition: width 0.25s ease, background-color 0.25s ease;
+}
+
+/* ==================== CENTER WORKSPACE TABS ==================== */
+.center-stage-tab {
+  background-color: var(--surface-charcoal);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+  cursor: pointer;
+}
+
+.center-stage-tab:hover {
+  background-color: var(--surface-elevated);
+  color: var(--text-primary);
+}
+
+.center-stage-tab.center-tab-active {
+  background-color: var(--surface-hover);
+  border-color: var(--accent-olive);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* ==================== SECTOR 9 MAP NODES ==================== */
+.map-zone-node {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background-color: rgba(18, 19, 22, 0.92);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.12s ease, border-color 0.12s ease, background-color 0.12s ease;
+  z-index: 5;
+}
+
+.map-zone-node:hover {
+  transform: translate(-50%, -50%) scale(1.06);
+  border-color: #e4e7ec;
+  z-index: 10;
+}
+
+.map-zone-node.is-current {
+  background-color: #293327;
+  border-color: #4ade80;
+  color: #ffffff;
+  font-weight: 700;
+  z-index: 12;
+}
+
+.map-zone-node.is-selected {
+  border-color: #fbbf24;
+  color: #fef3c7;
+  z-index: 11;
+}
+
+/* ==================== RADIO TRANSCEIVER HARDWARE ==================== */
+.radio-chassis {
+  background-color: #16181d;
+  border: 1px solid var(--border-strong);
+}
+
+.radio-crt-screen {
+  background-color: #0b140e;
+  border: 1px solid #1f3b28;
+}
+
+.radio-speaker-grille {
+  background-image: radial-gradient(#2e323b 1.25px, transparent 1.25px);
+  background-size: 6px 6px;
+  background-color: #0f1114;
+  border: 1px solid #262a33;
+}
+
+.radio-rotary-knob {
+  background: radial-gradient(circle at 35% 35%, #2e323b, #121316);
+  border: 2px solid #4b5563;
+}
+
+.radio-knob-needle {
+  position: absolute;
+  top: 4px;
+  width: 2px;
+  height: 14px;
+  background-color: #4ade80;
+  transform-origin: bottom center;
+}
+
+@keyframes radioEqBounce {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1); }
+}
+
+.radio-eq-bar {
+  transform-origin: bottom;
+  animation: radioEqBounce 0.9s ease-in-out infinite;
+}
+
+/* ==================== D20 ROLLING ANIMATION ==================== */
+@keyframes d20SpinRoll {
+  0% { transform: rotate(0deg) scale(0.82); }
+  50% { transform: rotate(195deg) scale(1.1); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+.d20-rolling {
+  animation: d20SpinRoll 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ==================== FLOATING LOOT WINDOW & MOBILE DOCK ==================== */
+#desktop-floating-loot-window.is-dragging {
+  opacity: 0.92;
+  border-color: var(--accent-olive);
+}
+
+.mob-dock-btn.mob-dock-active {
+  background-color: var(--surface-elevated);
+  color: #ffffff;
+  border-top: 2px solid var(--accent-olive);
+}
+
+.mob-dock-btn.mob-dock-alert {
+  animation: pulseAlert 1s ease-in-out infinite;
+  color: #fca5a5;
+}
+
+@keyframes pulseAlert {
+  0%, 100% {
+    background-color: #121316;
+  }
+  50% {
+    background-color: #2a1618;
+  }
+}
+
+/* ==================== SKELETON SHIMMER LOADER ==================== */
+@keyframes drSkeletonShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.dr-skeleton {
+  background-color: #181a1f;
+  background-image: linear-gradient(
+    90deg,
+    #181a1f 0%,
+    #252932 50%,
+    #181a1f 100%
+  );
+  background-size: 200% 100%;
+  border: 1px solid #2e323b;
+  animation: drSkeletonShimmer 1.35s ease-in-out infinite;
+}
+
+/* ==================== RESPONSIVE MOBILE VIEW TOGGLING ==================== */
+@media (max-width: 1023px) {
+  #screen-game[data-mobile-view="scene"] #hud-column {
+    display: none;
+  }
+  #screen-game[data-mobile-view="hud"] #scene-column {
+    display: none;
+  }
+}
+
+/* ==================== WEATHER ATMOSPHERIC SCENE OVERLAYS ==================== */
+@keyframes weatherRainDrift {
+  0% { background-position: 0 0; }
+  100% { background-position: -24px 64px; }
+}
+
+@keyframes weatherHeatPulse {
+  0%, 100% { opacity: 0.18; }
+  50% { opacity: 0.36; }
+}
+
+.weather-overlay-rain {
+  background-image: repeating-linear-gradient(
+    108deg,
+    transparent 0px,
+    transparent 11px,
+    rgba(125, 211, 252, 0.22) 12px,
+    transparent 13px
+  );
+  background-size: 32px 64px;
+  animation: weatherRainDrift 0.55s linear infinite;
+}
+
+.weather-overlay-frost {
+  box-shadow: inset 0 0 28px rgba(56, 189, 248, 0.42);
+  background: radial-gradient(circle at center, transparent 52%, rgba(186, 230, 253, 0.22) 100%);
+}
+
+.weather-overlay-heat {
+  background: linear-gradient(0deg, rgba(245, 158, 11, 0.28) 0%, rgba(239, 68, 68, 0.14) 55%, transparent 100%);
+  animation: weatherHeatPulse 2.2s ease-in-out infinite;
+}
+
+.weather-overlay-spore {
+  background-image:
+    radial-gradient(circle at 20% 35%, rgba(163, 230, 53, 0.24) 1.5px, transparent 2px),
+    radial-gradient(circle at 72% 65%, rgba(250, 204, 21, 0.2) 1.5px, transparent 2px),
+    radial-gradient(circle at 48% 22%, rgba(163, 230, 53, 0.18) 1px, transparent 2px);
+  background-size: 72px 54px;
+}
